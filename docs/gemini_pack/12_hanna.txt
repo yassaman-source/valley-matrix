@@ -1,0 +1,35 @@
+# Hanna (hanna) — rancher: cows, pigs and chickens; widow · female · parent · widowed · not romanceable
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 168,
+  "build": "sturdy, strong forearms, upright",
+  "hair": "brown with silver streaks, a thick braid pinned up under a cotton kerchief",
+  "eyes": "tired hazel, kind",
+  "skin": "sun-weathered, rosy cheeks",
+  "outfit": "faded blue work dress with rolled sleeves, a sturdy apron, rubber boots",
+  "accessories": "a kerchief, her wedding ring on a cord around her neck, an egg basket",
+  "palette": [
+    "#4A6B8A",
+    "#C9B79C",
+    "#7A5C3E"
+  ],
+  "silhouette": "kerchief + apron + bucket",
+  "face": "strong, warm face with deep smile lines",
+  "charm": "wipes her hands on her apron before she hugs anyone; smells of hay and warm milk",
+  "signaturePose": "a bucket in one hand, the other hand on her hip, half a smile"
+}
+
+## Personality (so the face and pose fit)
+- Traits: hardworking, practical, dry humor; tired but unbreakable; fiercely proud of her two children; carries her husband's memory quietly
+- Ethics: family first; honest work; let the grieving talk
+- Voice: Plain and warm, farm sayings, tells you to eat something.
+- Likes: early milking, sunrise over the pasture, children who clean their plate. Dislikes: wasted feed, hurried goodbyes.
+
+## Family and relations
+Mary (daughter), Theo (son), Marta (sells_milk_to), Dr. Hale (friend)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

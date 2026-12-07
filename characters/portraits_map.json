@@ -1,0 +1,288 @@
+{
+  "size": 512,
+  "style": "stylized-low-poly",
+  "generatedOriginal": true,
+  "sourceOfTruth": "ai_schemas/personas/<id>.json section look, drawn from scratch",
+  "background": "plain light grey",
+  "camera": "3/4 bust for *_neutral and *_happy; front A-pose for concept_front",
+  "note": "Old six (Iris-librarian, Daphne, Margot, Marta, Finn, Orlando) retired 2026-10-20. Iris here is the school teacher with soft pink hair. Peter has no costume, no mask, no red-and-blue palette. Theo is a child of 8 in ordinary clothes.",
+  "order": [
+    "ella",
+    "mary",
+    "jasmine",
+    "sherry",
+    "sara",
+    "gabriel",
+    "peter",
+    "tony",
+    "bill",
+    "will",
+    "iris",
+    "theo"
+  ],
+  "palette": {
+    "ella": [
+      "#E8A0B4",
+      "#7A4B2E",
+      "#F5E6D3"
+    ],
+    "mary": [
+      "#2B2B2B",
+      "#6B7F4E",
+      "#C9B79C"
+    ],
+    "jasmine": [
+      "#7B3FA0",
+      "#1A1A1A",
+      "#E8D5F0"
+    ],
+    "sherry": [
+      "#A8452C",
+      "#4F7A4B",
+      "#EFE3CC"
+    ],
+    "sara": [
+      "#3D3D5C",
+      "#C6803E",
+      "#8FB8A8"
+    ],
+    "gabriel": [
+      "#3E6FA8",
+      "#2F3E5C",
+      "#D9B66A"
+    ],
+    "peter": [
+      "#6B7A3F",
+      "#B07D3E",
+      "#D8D2C4"
+    ],
+    "tony": [
+      "#2F5D62",
+      "#C9A867",
+      "#E4E0D6"
+    ],
+    "bill": [
+      "#2E5E3E",
+      "#E9DFC7",
+      "#8C6A3F"
+    ],
+    "will": [
+      "#3F5A3A",
+      "#6B4A2F",
+      "#B7A98B"
+    ],
+    "iris": [
+      "#E8A1B8",
+      "#5E8C8A",
+      "#F3E9D8"
+    ],
+    "theo": [
+      "#F2C230",
+      "#4C6A92",
+      "#8A5A3C"
+    ]
+  },
+  "files": {
+    "ella_neutral": "UnityProject/Assets/Resources/Portraits/ella_neutral.png",
+    "ella_happy": "UnityProject/Assets/Resources/Portraits/ella_happy.png",
+    "ella_concept_front": "characters/ella/concept_front.png",
+    "mary_neutral": "UnityProject/Assets/Resources/Portraits/mary_neutral.png",
+    "mary_happy": "UnityProject/Assets/Resources/Portraits/mary_happy.png",
+    "mary_concept_front": "characters/mary/concept_front.png",
+    "jasmine_neutral": "UnityProject/Assets/Resources/Portraits/jasmine_neutral.png",
+    "jasmine_happy": "UnityProject/Assets/Resources/Portraits/jasmine_happy.png",
+    "jasmine_concept_front": "characters/jasmine/concept_front.png",
+    "sherry_neutral": "UnityProject/Assets/Resources/Portraits/sherry_neutral.png",
+    "jasmine_a_side": "characters/jasmine/a_side.png",
+    "jasmine_a_back": "characters/jasmine/a_back.png",
+    "jasmine_t_front": "characters/jasmine/t_front.png",
+    "jasmine_t_side": "characters/jasmine/t_side.png",
+    "jasmine_t_back": "characters/jasmine/t_back.png"
+  },
+  "lookGaps": {
+    "theo": [
+      "face",
+      "charm",
+      "signaturePose",
+      "notes"
+    ]
+  },
+  "MISSING": [
+    {
+      "character": "sherry",
+      "asset": "happy",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Keep the exact same woman as sherry_neutral, same face, same red half-up braided hair, same wooden comb, same freckles, same green laced vest #4F7A4B, same cream embroidered blouse #EFE3CC, same herb pouch, same light-grey background, same three-quarter bust. Change only the expression to a soft genuine smile. No new clothes. No text."
+    },
+    {
+      "character": "sherry",
+      "asset": "concept_front",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Redraw this exact person as a full-body front view, relaxed A-pose, arms slightly out, plain light-grey background, no text, no extra accessories. Stylized low-poly cozy valley game character, original, readable at phone size. Adult woman 25. Same face as the neutral bust. Long red hair half tied in a braided knot at the crown, back loose past the shoulders, wooden hair comb. Green eyes with gold flecks, fair skin, light freckles, gentle oval, small nose, neutral closed mouth. Cream blouse with embroidered sleeves #EFE3CC, green wool vest laced at the front #4F7A4B, ankle-length rust skirt #A8452C with a woven hem, apron, herb pouch on a cord, small wicker basket in one hand if it fits the A-pose without changing the pose much (or hung from the elbow). Palette only #A8452C, #4F7A4B, #EFE3CC."
+    },
+    {
+      "character": "sara",
+      "asset": "neutral",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Stylized low-poly 3D bust portrait, cozy original valley farming game, readable on a phone, simplified geometric shapes, matte materials, three-quarter view, head and shoulders, plain light-grey background, no text, no watermark, no logo. Completely original face. Do not resemble any character from a game, film, comic, or anime. Do not add clothing, jewelry, or features that are not listed. Adult woman, 27, tall slender. Black shoulder-length messy hair with exactly two brown-dyed locks at the front framing the face. Dark grey-brown intense eyes. Pale olive skin, a faint paint smudge on one cheek. High cheekbones, strong brows. Neutral closed mouth. Long patchwork linen tunic, scarf, paint splashes. Brush tucked behind one ear. Palette only #3D3D5C, #C6803E, #8FB8A8."
+    },
+    {
+      "character": "sara",
+      "asset": "happy",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Image-to-image from sara_neutral. Keep the same face, two brown front locks, paint smudge, patchwork tunic, scarf, brush behind the ear, light-grey background, three-quarter bust. Change only the expression to a small calm smile. No new features. No text."
+    },
+    {
+      "character": "sara",
+      "asset": "concept_front",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Redraw this exact person as a full-body front view, relaxed A-pose, arms slightly out, plain light-grey background, no text, no extra accessories. Stylized low-poly cozy valley game character, original, readable at phone size. Adult woman 27. Black shoulder-length messy hair, two brown-dyed front locks like a crown frame. Dark grey-brown eyes, pale olive skin, faint paint smudge on one cheek, high cheekbones, strong brows, neutral closed mouth. Long patchwork linen tunic, wide-leg trousers, scarf, paint splashes on the clothes. Brush behind the ear, clay under the fingernails, a sketchbook in one hand only if it does not break the A-pose; otherwise sketchbook at her side. Palette only #3D3D5C, #C6803E, #8FB8A8."
+    },
+    {
+      "character": "gabriel",
+      "asset": "neutral",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Stylized low-poly 3D bust portrait, cozy original valley farming game, readable on a phone, simplified geometric shapes, matte materials, three-quarter view, head and shoulders, plain light-grey background, no text, no watermark, no logo. Completely original face. Do not resemble any character from a game, film, comic, or anime. Do not add clothing, jewelry, or features that are not listed. Adult man, 31, tall, broad-shouldered. Blond hair swept back, longer on top, golden. Bright blue-grey eyes. Fair skin, light stubble, strong jaw, neutral closed mouth. Blue chambray shirt rolled sleeves #3E6FA8, dark canvas apron #2F3E5C. Small forge scar on the left wrist, small copper ring, tanned forearms. Palette only #3E6FA8, #2F3E5C, #D9B66A. Ordinary blacksmith clothes. Not armor."
+    },
+    {
+      "character": "gabriel",
+      "asset": "happy",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Image-to-image from gabriel_neutral. Same face, blond hair, stubble, blue shirt, dark apron, scar, copper ring, light-grey background. Change only the expression to a slow small smile. No new features. No text."
+    },
+    {
+      "character": "gabriel",
+      "asset": "concept_front",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Redraw this exact person as a full-body front view, relaxed A-pose, arms slightly out, plain light-grey background, no text, no extra accessories. Stylized low-poly cozy valley game character, original, readable at phone size. Adult man 31, tall broad. Blond swept-back hair, bright blue-grey eyes, fair skin, light stubble, strong jaw, neutral mouth. Blue chambray shirt rolled sleeves #3E6FA8, dark blue jeans #2F3E5C, leather boots, canvas apron. Leather gloves tucked in a pocket, small copper ring, small forge scar on the left wrist. Palette only #3E6FA8, #2F3E5C, #D9B66A."
+    },
+    {
+      "character": "peter",
+      "asset": "neutral",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Stylized low-poly 3D bust portrait, cozy original valley farming game, readable on a phone, simplified geometric shapes, matte materials, three-quarter view, head and shoulders, plain light-grey background, no text, no watermark, no logo. Completely original face. Do not resemble any character from a game, film, comic, or anime. Do not add clothing, jewelry, or features that are not listed. Adult man, 25, lean and wiry, a bit gangly. Messy light-brown hair that never stays flat, a speck of sawdust. Warm brown quick eyes, a little tired. Light skin, a few freckles across the nose, boyish friendly face, faint scar on the chin. Neutral closed mouth, not a grin. Olive canvas work jacket #6B7A3F over a grey henley, brown trousers #B07D3E. Goggles pushed up on his forehead, a pencil behind one ear. Palette only #6B7A3F, #B07D3E, #D8D2C4. NO costume, NO mask, NO cape, NO red-and-blue colors, NO emblem. Ordinary carpenter."
+    },
+    {
+      "character": "peter",
+      "asset": "happy",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Image-to-image from peter_neutral. Same face, messy light-brown hair, sawdust, goggles on the forehead, pencil, olive jacket, chin scar, freckles. Change only the expression to an easy grin. Still no mask, no costume, no red or blue. No text."
+    },
+    {
+      "character": "peter",
+      "asset": "concept_front",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Redraw this exact person as a full-body front view, relaxed A-pose, arms slightly out, plain light-grey background, no text, no extra accessories. Stylized low-poly cozy valley game character, original, readable at phone size. Adult man 25, lean wiry. Messy light-brown hair, sawdust speck, warm brown eyes, light skin, freckles on the nose, faint chin scar, neutral mouth. Olive canvas work jacket #6B7A3F over grey henley, brown trousers with patched knees #B07D3E, worn boots. Tool roll on his back, goggles on the forehead, pencil behind the ear. Palette only #6B7A3F, #B07D3E, #D8D2C4. No costume, no mask, no red-and-blue palette."
+    },
+    {
+      "character": "tony",
+      "asset": "neutral",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Stylized low-poly 3D bust portrait, cozy original valley farming game, readable on a phone, simplified geometric shapes, matte materials, three-quarter view, head and shoulders, plain light-grey background, no text, no watermark, no logo. Completely original face. Do not resemble any character from a game, film, comic, or anime. Do not add clothing, jewelry, or features that are not listed. Adult man, 26, broad and sturdy. Short wavy black hair, salt-stiff. Deep dark brown eyes, crinkled corners. Deeply sun-tanned skin, strong open face, light stubble. Neutral closed mouth. Grey linen shirt rolled sleeves #E4E0D6, canvas waders folded at the waist, rope belt. Woven bracelet. Palette only #2F5D62, #C9A867, #E4E0D6. Ordinary fisherman. No logo."
+    },
+    {
+      "character": "tony",
+      "asset": "happy",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Image-to-image from tony_neutral. Same face, short wavy black hair, tan, stubble, grey shirt, rope belt, bracelet. Change only the expression to a wide easy grin. No new features. No text."
+    },
+    {
+      "character": "tony",
+      "asset": "concept_front",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Redraw this exact person as a full-body front view, relaxed A-pose, arms slightly out, plain light-grey background, no text, no extra accessories. Stylized low-poly cozy valley game character, original, readable at phone size. Adult man 26, broad sturdy sailor stance. Short wavy black salt-stiff hair, deep dark brown eyes, deeply sun-tanned, light stubble, neutral mouth. Grey linen shirt rolled sleeves, canvas waders folded at the waist, rope belt, woven bracelet, a small tackle box in one hand only if the A-pose still reads. Palette only #2F5D62, #C9A867, #E4E0D6."
+    },
+    {
+      "character": "bill",
+      "asset": "neutral",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Stylized low-poly 3D bust portrait, cozy original valley farming game, readable on a phone, simplified geometric shapes, matte materials, three-quarter view, head and shoulders, plain light-grey background, no text, no watermark, no logo. Completely original face. Do not resemble any character from a game, film, comic, or anime. Do not add clothing, jewelry, or features that are not listed. Adult man, 28, athletic, groomed, perfect posture. Light brown hair, expensively styled, one tidy wave over the forehead. Hazel eyes, sharp, half-lidded. Fair skin with a light hiking tan. Handsome sharp jaw. Neutral closed mouth, not a smirk yet. Cream cable-knit sweater #E9DFC7 under a tailored forest-green outdoor jacket #2E5E3E. Brass compass on a chain. Palette only #2E5E3E, #E9DFC7, #8C6A3F. No logo, no monogram that reads as text."
+    },
+    {
+      "character": "bill",
+      "asset": "happy",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Image-to-image from bill_neutral. Same face, tidy wave, green jacket, cream sweater, compass. Change only the expression to a practiced smirk. No text, no readable monogram."
+    },
+    {
+      "character": "bill",
+      "asset": "concept_front",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Redraw this exact person as a full-body front view, relaxed A-pose, arms slightly out, plain light-grey background, no text, no extra accessories. Stylized low-poly cozy valley game character, original, readable at phone size. Adult man 28, athletic groomed posture. Light brown tidy wave, hazel eyes, fair skin light tan, sharp jaw, neutral mouth. Cream cable-knit sweater #E9DFC7, tailored forest-green jacket #2E5E3E, tan trousers #8C6A3F, polished hiking boots. Brass compass on a chain, leather watch, canteen with no readable letters. Palette only #2E5E3E, #E9DFC7, #8C6A3F."
+    },
+    {
+      "character": "will",
+      "asset": "neutral",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Stylized low-poly 3D bust portrait, cozy original valley farming game, readable on a phone, simplified geometric shapes, matte materials, three-quarter view, head and shoulders, plain light-grey background, no text, no watermark, no logo. Completely original face. Do not resemble any character from a game, film, comic, or anime. Do not add clothing, jewelry, or features that are not listed. Adult man, 29, tall and rangy. Dark brown jaw-length hair tied back loosely. Green-grey steady eyes. Weathered tan skin, thin scar over the left eyebrow, short beard. Serious neutral mouth. Dark green wool shirt #3F5A3A, leather vest #6B4A2F, a feather tucked in the vest. Palette only #3F5A3A, #6B4A2F, #B7A98B. No logo."
+    },
+    {
+      "character": "will",
+      "asset": "happy",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Image-to-image from will_neutral. Same face, tied-back dark hair, eyebrow scar, short beard, green shirt, leather vest, feather. Change only the expression to a rare small crooked smile. No new features. No text."
+    },
+    {
+      "character": "will",
+      "asset": "concept_front",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Redraw this exact person as a full-body front view, relaxed A-pose, arms slightly out, plain light-grey background, no text, no extra accessories. Stylized low-poly cozy valley game character, original, readable at phone size. Adult man 29, tall rangy. Dark brown jaw-length hair tied back loosely, green-grey eyes, weathered tan, thin scar over the left eyebrow, short beard, serious neutral mouth. Dark green wool shirt #3F5A3A, leather vest #6B4A2F, brown trousers, high boots. Bow and quiver on his back, bone-handled knife at the hip, feather in the vest. Palette only #3F5A3A, #6B4A2F, #B7A98B."
+    },
+    {
+      "character": "iris",
+      "asset": "neutral",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Stylized low-poly 3D bust portrait, cozy original valley farming game, readable on a phone, simplified geometric shapes, matte materials, three-quarter view, head and shoulders, plain light-grey background, no text, no watermark, no logo. Completely original face. Do not resemble any character from a game, film, comic, or anime. Do not add clothing, jewelry, or features that are not listed. Adult woman, 26, school teacher, NOT a librarian, NOT violet hair. Slender. Soft pink wavy hair to the shoulders exactly #E8A1B8, a tiny braid at one temple, a cream clip shaped like a closed book. Grey-green kind eyes. Fair skin, freckles, round gentle face. Neutral expression: small closed mouth, not yet the shy smile. Teal cardigan #5E8C8A over a cream blouse #F3E9D8. Chalk dust on the fingertips. Palette only #E8A1B8, #5E8C8A, #F3E9D8."
+    },
+    {
+      "character": "iris",
+      "asset": "happy",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Image-to-image from iris_neutral. Same adult teacher, same soft pink shoulder-length waves, tiny temple braid, cream book-shaped clip, freckles, teal cardigan, cream blouse. Change only the expression to a small shy smile. No text."
+    },
+    {
+      "character": "iris",
+      "asset": "concept_front",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Redraw this exact person as a full-body front view, relaxed A-pose, arms slightly out, plain light-grey background, no text, no extra accessories. Stylized low-poly cozy valley game character, original, readable at phone size. Adult woman 26, school teacher. Soft pink wavy hair to the shoulders #E8A1B8, tiny braid at one temple, cream book-shaped clip. Grey-green eyes, fair skin, freckles, round gentle face, neutral closed mouth. Teal cardigan #5E8C8A, cream blouse #F3E9D8, long denim-blue skirt, soft flat boots. A satchel of picture books at her side, chalk dust on fingertips. Palette only #E8A1B8, #5E8C8A, #F3E9D8. Not the old librarian."
+    },
+    {
+      "character": "theo",
+      "asset": "neutral",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Stylized low-poly 3D bust portrait of an original child, age 8, for a cozy valley farming game. Fully clothed, ordinary everyday clothes, friendly, nothing suggestive, no romance. Readable on a phone. Simplified geometric shapes, matte materials, three-quarter view, head and shoulders, plain light-grey background, no text, no logo. Completely original. Do not resemble any character from a game, film, comic, or anime. Do not add features that are not listed. Small child, 125 cm, wiry. Messy black hair with one stubborn cowlick. Big dark curious eyes. Light brown skin. Neutral calm closed mouth, still friendly. Oversized yellow raincoat exactly #F2C230. A bit of blue #4C6A92 and brown #8A5A3C may show at the collar or cuffs only. Palette only #F2C230, #4C6A92, #8A5A3C. Look block has no face description beyond hair, eyes, and skin, and no charm, signaturePose, or notes. Do not invent those."
+    },
+    {
+      "character": "theo",
+      "asset": "happy",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Image-to-image from theo_neutral. Same 8-year-old child, same messy black cowlick, same big dark eyes, same light brown skin, same oversized yellow raincoat, same light-grey background. Change only the expression to a friendly smile. Fully clothed, nothing suggestive. No text."
+    },
+    {
+      "character": "theo",
+      "asset": "concept_front",
+      "reason": "image tool returned a generation limit before this image",
+      "prompt": "Redraw this exact person as a full-body front view, relaxed A-pose, arms slightly out, plain light-grey background, no text, no extra accessories. Stylized low-poly cozy valley game character, original, readable at phone size. Child age 8, small, 125 cm, wiry, fully clothed, ordinary clothes, friendly, nothing suggestive. Messy black hair, one stubborn cowlick, big dark curious eyes, light brown skin, neutral friendly mouth. Oversized yellow raincoat #F2C230 over patched shorts, scraped knees, mismatched socks. A glass jar and a wooden toy sword may sit at his sides but he stays in an A-pose. Palette only #F2C230, #4C6A92, #8A5A3C. No face, charm, signaturePose, or notes were in the look block; do not invent them."
+    }
+  ],
+  "tool": "imagine text-to-image for neutrals; imagine image-to-image for happy and concept_front, using the neutral as the source so the face matches. Seed is not exposed by the tool.",
+  "styleNote": "Asked for stylized low-poly. The tool returned soft stylized 3D, consistent across the finished set, not hard-facet polygons.",
+  "done": [
+    "ella",
+    "mary",
+    "jasmine"
+  ],
+  "partial": {
+    "sherry": [
+      "neutral only",
+      "happy missing",
+      "concept_front missing"
+    ]
+  },
+  "ownerOverrides": {
+    "date": "2026-10-23",
+    "ella": "Apron removed 2026-10-23. Clean pink blouse, cream collar/jacket, brown trousers, white sneakers. No flour, no stains.",
+    "mary": "Belt book removed 2026-10-23. Small beige crossbody bag instead.",
+    "jasmine": "Owner approved the busts and front A-pose. Modeling turnaround added: A side, A back, T front, T side, T back, plus a relaxed T. Uploaded to Drive Characters/Jasmine."
+  }
+}

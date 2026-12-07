@@ -1,0 +1,91 @@
+{
+  "version": "1.0",
+  "note": "Slots are WEEK blocks, not real days. One game week ≈ 15–20 min play.",
+  "romanceable": ["ella", "mary", "jasmine", "sherry", "sara", "gabriel", "peter", "tony", "bill", "will"],
+  "weekly_rotation": [
+    { "game_week_index_mod_7": 0, "focus": ["ella", "gabriel"], "half": ["mary"] },
+    { "game_week_index_mod_7": 1, "focus": ["mary", "peter"], "half": ["sherry"] },
+    { "game_week_index_mod_7": 2, "focus": ["jasmine", "tony"], "half": ["bill"] },
+    { "game_week_index_mod_7": 3, "focus": ["sherry", "sara"], "half": ["ella"] },
+    { "game_week_index_mod_7": 4, "focus": ["gabriel", "will"], "half": ["peter"] },
+    { "game_week_index_mod_7": 5, "focus": ["tony", "bill"], "half": ["jasmine"] },
+    { "game_week_index_mod_7": 6, "focus": ["sara", "will"], "half": [] }
+  ],
+  "slots": {
+    "morning": "start_of_game_week_session",
+    "midday": "middle_of_session",
+    "evening": "late_in_session"
+  },
+  "routines": {
+    "ella": {
+      "place_ids": ["store", "plaza"],
+      "morning": "open_store_tidy_counter",
+      "midday": "help_customers_kind",
+      "evening": "close_store_flowers",
+      "learn_hooks": ["helped_player", "player_tired", "gift_flower"]
+    },
+    "mary": {
+      "place_ids": ["ranch", "library"],
+      "morning": "feed_animals_fence",
+      "midday": "ranch_work",
+      "evening": "read_book_or_theo",
+      "learn_hooks": ["theo_safe", "book_shared", "truth_told"]
+    },
+    "jasmine": {
+      "place_ids": ["library", "plaza"],
+      "morning": "shelve_books",
+      "midday": "lend_books",
+      "evening": "warm_chat_plaza",
+      "learn_hooks": ["lonely_npc", "kind_compliment", "family_ok"]
+    },
+    "sherry": {
+      "place_ids": ["clinic", "forest"],
+      "morning": "gather_herbs_edge",
+      "midday": "dry_herbs",
+      "evening": "quiet_walk",
+      "learn_hooks": ["player_hurt", "shared_herb", "quiet_respected"]
+    },
+    "sara": {
+      "place_ids": ["art_house", "lake"],
+      "morning": "sketch_or_sculpt",
+      "midday": "solo_work",
+      "evening": "rare_plaza_visit",
+      "learn_hooks": ["privacy_respected", "art_praised_gently", "no_pressure"]
+    },
+    "gabriel": {
+      "place_ids": ["smithy", "plaza"],
+      "morning": "forge_work",
+      "midday": "orders",
+      "evening": "short_rest_plaza",
+      "learn_hooks": ["hard_work_helped", "cruelty_seen", "respect"]
+    },
+    "peter": {
+      "place_ids": ["workshop", "farm"],
+      "morning": "tools_wood",
+      "midday": "repair_build",
+      "evening": "think_walk",
+      "learn_hooks": ["broken_item", "idea_shared", "family"]
+    },
+    "tony": {
+      "place_ids": ["harbor", "beach"],
+      "morning": "boat_nets",
+      "midday": "fish",
+      "evening": "share_catch",
+      "learn_hooks": ["helped_haul", "no_waste", "sea_talk"]
+    },
+    "bill": {
+      "place_ids": ["town_hall", "plaza", "lake"],
+      "morning": "light_duty",
+      "midday": "plaza_talk",
+      "evening": "social_or_camp",
+      "learn_hooks": ["included_someone", "no_status_flex", "invite"]
+    },
+    "will": {
+      "place_ids": ["forest", "forest_cabin", "waterfall"],
+      "morning": "path_check",
+      "midday": "deep_forest_need_only",
+      "evening": "cabin_or_view_quiet",
+      "learn_hooks": ["distance_respected", "child_kept_safe", "honest_short"]
+    }
+  }
+}

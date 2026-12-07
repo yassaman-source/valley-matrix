@@ -1,0 +1,36 @@
+# Gabriel (gabriel) — blacksmith's son, works the forge with his father · male · youth · single · romance candidate, open to male and female players
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 188,
+  "build": "tall, broad-shouldered, strong forearms",
+  "hair": "blond, swept back, a little longer on top, golden in the light",
+  "eyes": "bright blue-grey",
+  "skin": "fair, tanned forearms, a small forge scar on the left wrist",
+  "outfit": "blue chambray shirt with rolled sleeves, dark blue jeans, leather boots, a canvas apron at work",
+  "accessories": "leather gloves tucked in a pocket, a small copper ring",
+  "palette": [
+    "#3E6FA8",
+    "#2F3E5C",
+    "#D9B66A"
+  ],
+  "silhouette": "tall blond figure in blue",
+  "notes": "the oldest of the youths; blond and tall (both readings of the owner's note); can be romanced by players of any gender",
+  "face": "handsome: strong jaw, light stubble, a slow, rare smile",
+  "charm": "rolls his sleeves up before he speaks about anything he cares about",
+  "signaturePose": "arms folded, one boot against the anvil"
+}
+
+## Personality (so the face and pose fit)
+- Traits: calm, steady, quietly confident; protective; speaks little but means it; handsome and unbothered by it
+- Ethics: do the work well; stand up for family; never bully
+- Voice: Low and even, short sentences, dry warmth.
+- Likes: mornings at the forge, clear blue skies, a well-balanced hammer. Dislikes: shoddy work, loud boasting.
+
+## Family and relations
+Magnus (father), Tony (friend), Peter (friend), Bill (old_rival), Sherry (friend), Jasmine (friend)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

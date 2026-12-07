@@ -1,0 +1,1094 @@
+{
+ "title": "Valley Matrix Map v3.4.1 (repo copy)",
+ "version": "3.4.1",
+ "units": "1 unit = 1 m",
+ "origin": "plaza center (0,0)",
+ "axes": {
+  "x": "+East",
+  "z": "+North",
+  "y": "+Up"
+ },
+ "terrain": {
+  "global_y_offset": 5.0,
+  "note": "Unity terrain cannot store y<0. Heightmap stores world_y+global_y_offset (tools/world/make_terrain.py). Every Unity Y = map y + global_y_offset (MapPlacer applies it). Water: sea plane at sea_level_y; river water follows main_river.centerline_xz_y (one plane cannot serve it: it falls ~55 m); lake needs none (river widening); hidden_lake has its own closed plane at hidden_lake_water_y (below sea level, floor hidden_lake_floor_y); the heightmap stores down to -global_y_offset.",
+  "sea_level_y": 0.0,
+  "hidden_lake_water_y": -1.0,
+  "hidden_lake_floor_y": -4.0
+ },
+ "source": "Claude 2026-10-24: Grok's Drive v3.4.1 (external file) deltas re-applied by hand to this copy: hidden lake underground spring only, workshop -> Peter's shed by the library, carpenter at the old site, homes for the real cast, mayor_house dropped, path lengths = straight line (real walks wind: multiply ~1.3). desc strings omitted. Drive file still has a dangling hidden_water.mountain_stream_inlet and a path plaza->mayor_house.",
+ "cast_note": "`home` lists the persona ids that live there (ai_schemas/personas). flowers, hills, farm_hut have no persona card (owner decision). tools/check_map.py enforces card location ids.",
+ "envelope": {
+  "x_min": -2900,
+  "x_max": 3000,
+  "z_min": -1880,
+  "z_max": 1800
+ },
+ "main_river": {
+  "width_m": 16,
+  "centerline_xz_y": [
+   [
+    -200,
+    1550,
+    55
+   ],
+   [
+    -200,
+    1400,
+    38
+   ],
+   [
+    -200,
+    1100,
+    28
+   ],
+   [
+    -200,
+    950,
+    18
+   ],
+   [
+    -180,
+    700,
+    14
+   ],
+   [
+    -150,
+    500,
+    12
+   ],
+   [
+    -125,
+    450,
+    11
+   ],
+   [
+    -120,
+    300,
+    10
+   ],
+   [
+    -100,
+    100,
+    8
+   ],
+   [
+    -90,
+    0,
+    7
+   ],
+   [
+    -85,
+    -140,
+    6
+   ],
+   [
+    -80,
+    -300,
+    5
+   ],
+   [
+    -50,
+    -700,
+    3
+   ],
+   [
+    -20,
+    -1100,
+    1
+   ],
+   [
+    30,
+    -1600,
+    0
+   ]
+  ]
+ },
+ "chunks": {
+  "cell_size_m": 512,
+  "load_rule": "current chunk + 8 neighbours resident; rest unloaded (Addressables/Additive); interiors = separate scenes; distant mountains far-LOD only",
+  "npc_rule": "NPCs in unloaded chunks are data only (location id + schedule)",
+  "budget_per_chunk_UNVERIFIED": {
+   "triangles": 80000,
+   "draw_calls": 40
+  },
+  "grid_note": "chunk = floor(x/512)_floor(z/512) of the place centre; large zones span several cells"
+ },
+ "addressables_groups": {
+  "farm_standalone": {
+   "members": [
+    "farm",
+    "farm_public_gate",
+    "farm_hut",
+    "farm_viewpoint",
+    "player_house"
+   ]
+  }
+ },
+ "library_gallery": {
+  "slots": [
+   {
+    "id": "g1",
+    "local_x": -8,
+    "local_y": 2.2,
+    "local_z": 4,
+    "w": 1.6,
+    "h": 1.2,
+    "facing": "south"
+   },
+   {
+    "id": "g2",
+    "local_x": -4,
+    "local_y": 2.2,
+    "local_z": 4,
+    "w": 1.6,
+    "h": 1.2,
+    "facing": "south"
+   },
+   {
+    "id": "g3",
+    "local_x": 0,
+    "local_y": 2.2,
+    "local_z": 4,
+    "w": 1.6,
+    "h": 1.2,
+    "facing": "south"
+   },
+   {
+    "id": "g4",
+    "local_x": 4,
+    "local_y": 2.2,
+    "local_z": 4,
+    "w": 1.6,
+    "h": 1.2,
+    "facing": "south"
+   },
+   {
+    "id": "g5",
+    "local_x": 8,
+    "local_y": 2.2,
+    "local_z": 4,
+    "w": 1.6,
+    "h": 1.2,
+    "facing": "south"
+   },
+   {
+    "id": "g6",
+    "local_x": -8,
+    "local_y": 2.2,
+    "local_z": -4,
+    "w": 1.6,
+    "h": 1.2,
+    "facing": "north"
+   },
+   {
+    "id": "g7",
+    "local_x": -4,
+    "local_y": 2.2,
+    "local_z": -4,
+    "w": 1.6,
+    "h": 1.2,
+    "facing": "north"
+   },
+   {
+    "id": "g8",
+    "local_x": 0,
+    "local_y": 2.2,
+    "local_z": -4,
+    "w": 1.6,
+    "h": 1.2,
+    "facing": "north"
+   },
+   {
+    "id": "g9",
+    "local_x": 4,
+    "local_y": 2.2,
+    "local_z": -4,
+    "w": 1.6,
+    "h": 1.2,
+    "facing": "north"
+   },
+   {
+    "id": "g10",
+    "local_x": 8,
+    "local_y": 2.2,
+    "local_z": -4,
+    "w": 1.6,
+    "h": 1.2,
+    "facing": "north"
+   }
+  ]
+ },
+ "places": [
+  {
+   "id": "plaza",
+   "x": 0,
+   "z": 0,
+   "y": 6,
+   "w": 80,
+   "d": 80,
+   "entrance": "open",
+   "chunk": "0_0",
+   "home": "",
+   "inside": ""
+  },
+  {
+   "id": "store",
+   "x": -180,
+   "z": 40,
+   "y": 6,
+   "w": 42,
+   "d": 32,
+   "entrance": "East",
+   "chunk": "-1_0",
+   "home": "ella,marta",
+   "inside": ""
+  },
+  {
+   "id": "library",
+   "x": 120,
+   "z": 30,
+   "y": 6,
+   "w": 36,
+   "d": 30,
+   "entrance": "West",
+   "chunk": "0_0",
+   "home": "livia,jasmine,peter,leo,milo",
+   "inside": ""
+  },
+  {
+   "id": "clinic",
+   "x": 40,
+   "z": 100,
+   "y": 6,
+   "w": 28,
+   "d": 24,
+   "entrance": "South",
+   "chunk": "0_0",
+   "home": "hale,sherry",
+   "inside": ""
+  },
+  {
+   "id": "cafe",
+   "x": 50,
+   "z": -90,
+   "y": 6,
+   "w": 30,
+   "d": 26,
+   "entrance": "North",
+   "chunk": "0_-1",
+   "home": "anton",
+   "inside": ""
+  },
+  {
+   "id": "bar",
+   "x": -35,
+   "z": -75,
+   "y": 6,
+   "w": 28,
+   "d": 24,
+   "entrance": "North",
+   "chunk": "-1_-1",
+   "home": "",
+   "inside": "",
+   "notes": "Village bar (placeholder name 'The Lantern'). Owner Jonas, evening waitress Ella. Adults only: children never enter (C# rule). South-west of the plaza, 23 m below its edge, 30 m from the river bank."
+  },
+  {
+   "id": "town_hall",
+   "x": 70,
+   "z": 60,
+   "y": 6,
+   "w": 26,
+   "d": 22,
+   "entrance": "South",
+   "chunk": "0_0",
+   "home": "edmund,rosa,bill",
+   "inside": ""
+  },
+  {
+   "id": "smithy",
+   "x": 90,
+   "z": 130,
+   "y": 7,
+   "w": 24,
+   "d": 20,
+   "entrance": "South",
+   "chunk": "0_0",
+   "home": "magnus,gabriel",
+   "inside": ""
+  },
+  {
+   "id": "school",
+   "x": 250,
+   "z": 100,
+   "y": 6,
+   "w": 40,
+   "d": 32,
+   "entrance": "West",
+   "chunk": "0_0",
+   "home": "",
+   "inside": ""
+  },
+  {
+   "id": "iris_nook",
+   "x": 280,
+   "z": 85,
+   "y": 6,
+   "w": 14,
+   "d": 12,
+   "entrance": "West",
+   "chunk": "0_0",
+   "home": "iris",
+   "inside": "",
+   "notes": "RESTORED by Claude: persona card iris has home=iris_nook; Grok removed it on Claude's wrong advice"
+  },
+  {
+   "id": "flowers",
+   "x": -60,
+   "z": 80,
+   "y": 6,
+   "w": 22,
+   "d": 20,
+   "entrance": "South",
+   "chunk": "-1_0",
+   "home": "",
+   "inside": ""
+  },
+  {
+   "id": "farm",
+   "x": 200,
+   "z": 600,
+   "y": 12,
+   "w": 420,
+   "d": 380,
+   "entrance": "N/E/S",
+   "chunk": "0_1",
+   "home": "",
+   "inside": "",
+   "standalone": true,
+   "addressables_group": "farm_standalone"
+  },
+  {
+   "id": "farm_public_gate",
+   "x": 200,
+   "z": 400,
+   "y": 8.0,
+   "w": 12,
+   "d": 8,
+   "entrance": "South",
+   "chunk": "0_0",
+   "home": "",
+   "inside": "",
+   "addressables_group": "farm_standalone"
+  },
+  {
+   "id": "farm_viewpoint",
+   "x": 280,
+   "z": 520,
+   "y": 14,
+   "w": 10,
+   "d": 8,
+   "entrance": "West",
+   "chunk": "0_1",
+   "home": "",
+   "inside": "farm",
+   "addressables_group": "farm_standalone"
+  },
+  {
+   "id": "player_house",
+   "x": 200,
+   "z": 600,
+   "y": 9.5,
+   "w": 14,
+   "d": 12,
+   "entrance": "South",
+   "chunk": "0_1",
+   "home": "player",
+   "inside": "farm",
+   "addressables_group": "farm_standalone"
+  },
+  {
+   "id": "farm_hut",
+   "x": 320,
+   "z": 480,
+   "y": 8.5,
+   "w": 16,
+   "d": 14,
+   "entrance": "West",
+   "chunk": "0_0",
+   "home": "",
+   "inside": "farm",
+   "addressables_group": "farm_standalone"
+  },
+  {
+   "id": "bus_station",
+   "x": 150,
+   "z": 920,
+   "y": 16,
+   "w": 28,
+   "d": 20,
+   "entrance": "South",
+   "chunk": "0_1",
+   "home": "",
+   "inside": "",
+   "notes": "platform + ticket booth + shelter + timetable board; fast-travel hub; arrival point for travelling merchants"
+  },
+  {
+   "id": "ranch",
+   "x": -250,
+   "z": -500,
+   "y": 8,
+   "w": 200,
+   "d": 150,
+   "entrance": "North",
+   "chunk": "-1_-1",
+   "home": "mary,hanna,theo",
+   "inside": ""
+  },
+  {
+   "id": "harbor",
+   "x": 30,
+   "z": -1600,
+   "y": 1,
+   "w": 50,
+   "d": 36,
+   "entrance": "North",
+   "chunk": "0_-4",
+   "home": "tony,jonas",
+   "inside": ""
+  },
+  {
+   "id": "beach",
+   "x": 0,
+   "z": -1750,
+   "y": 0,
+   "w": 2000,
+   "d": 260,
+   "entrance": "North",
+   "chunk": "0_-4",
+   "home": "",
+   "inside": ""
+  },
+  {
+   "id": "mountains",
+   "x": 0,
+   "z": 1400,
+   "y": 45,
+   "w": 3200,
+   "d": 800,
+   "entrance": "South",
+   "chunk": "0_2",
+   "home": "",
+   "inside": ""
+  },
+  {
+   "id": "waterfall",
+   "x": -200,
+   "z": 1550,
+   "y": 38,
+   "w": 36,
+   "d": 44,
+   "entrance": "South",
+   "chunk": "-1_3",
+   "home": "",
+   "inside": "mountains",
+   "notes": "top ~55, base ~22"
+  },
+  {
+   "id": "mine",
+   "x": -230,
+   "z": 1600,
+   "y": 48,
+   "w": 28,
+   "d": 22,
+   "entrance": "South",
+   "chunk": "-1_3",
+   "home": "",
+   "inside": "mountains"
+  },
+  {
+   "id": "lake",
+   "x": -200,
+   "z": 930,
+   "y": 16,
+   "w": 130,
+   "d": 100,
+   "entrance": "East",
+   "chunk": "-1_1",
+   "home": "",
+   "inside": "",
+   "notes": "main mid-lake on river"
+  },
+  {
+   "id": "workshop",
+   "x": 155.0,
+   "z": 42.0,
+   "y": 6,
+   "w": 16.0,
+   "d": 14.0,
+   "entrance": "West",
+   "chunk": "0_0",
+   "home": "peter",
+   "inside": "",
+   "notes": "Peter's wood shed behind the library (moved from the mountain base per Claude/owner 2026-10-24)"
+  },
+  {
+   "id": "carpenter",
+   "x": 100,
+   "z": 980,
+   "y": 18,
+   "w": 32,
+   "d": 28,
+   "entrance": "South",
+   "chunk": "0_1",
+   "home": "",
+   "inside": "",
+   "notes": "former workshop site; far carpenter building near the mountain road"
+  },
+  {
+   "id": "forest",
+   "x": -2000,
+   "z": -100,
+   "y": 10,
+   "w": 1800,
+   "d": 1400,
+   "entrance": "East",
+   "chunk": "-4_-1",
+   "home": "",
+   "inside": ""
+  },
+  {
+   "id": "forest_cabin",
+   "x": -380,
+   "z": 1520,
+   "y": 72.0,
+   "w": 18,
+   "d": 16,
+   "entrance": "East",
+   "chunk": "-1_2",
+   "home": "will",
+   "inside": "mountains",
+   "notes": "y = generated mountain ground (~72 m, near the summit): the cabin is very high on the mountain; check the walk and decide if it should move lower or into the forest"
+  },
+  {
+   "id": "forest_cave",
+   "x": -1600,
+   "z": -300,
+   "y": 8.5,
+   "w": 12,
+   "d": 10,
+   "entrance": "East",
+   "chunk": "-4_-1",
+   "home": "",
+   "inside": "forest"
+  },
+  {
+   "id": "old_stone",
+   "x": -1800,
+   "z": -150,
+   "y": 11,
+   "w": 4,
+   "d": 4,
+   "entrance": "",
+   "chunk": "-4_-1",
+   "home": "",
+   "inside": "forest"
+  },
+  {
+   "id": "hidden_lake",
+   "x": -1650,
+   "z": 180,
+   "y": 5.5,
+   "w": 90,
+   "d": 70,
+   "entrance": "South",
+   "chunk": "-4_0",
+   "home": "",
+   "inside": "forest",
+   "notes": "HIDDEN, closed sunken pit (cenote / cave-like) BELOW sea level: floor world y -4, own flat water plane at world y -1 (NOT the sea plane). Rim y 5.5 sits on the forest ground. No river or stream may ever connect: it is fed only from underground (glowing_spring). A true cave roof/overhang needs a mesh in Unity, a heightmap cannot do it."
+  },
+  {
+   "id": "glowing_spring",
+   "x": -1625,
+   "z": 180,
+   "y": -3.5,
+   "w": 6,
+   "d": 6,
+   "entrance": "South",
+   "chunk": "-4_0",
+   "home": "",
+   "inside": "hidden_lake",
+   "notes": "glowing underground spring at the pit wall feeding hidden_lake; no stream, no river"
+  },
+  {
+   "id": "hills",
+   "x": -420,
+   "z": 780,
+   "y": 28,
+   "w": 22,
+   "d": 18,
+   "entrance": "East",
+   "chunk": "-1_1",
+   "home": "",
+   "inside": ""
+  },
+  {
+   "id": "art_house",
+   "x": -15,
+   "z": -650,
+   "y": 5,
+   "w": 22,
+   "d": 20,
+   "entrance": "East",
+   "chunk": "-1_-2",
+   "home": "sara",
+   "inside": "",
+   "notes": "persona sara lives here (card home=art_house); Grok left home empty on Claude's wrong advice"
+  },
+  {
+   "id": "trader_camp",
+   "x": 1300,
+   "z": 60,
+   "y": 7,
+   "w": 28,
+   "d": 22,
+   "entrance": "West",
+   "chunk": "2_0",
+   "home": "idris",
+   "inside": ""
+  },
+  {
+   "id": "east_flats",
+   "x": 2300,
+   "z": -80,
+   "y": 5,
+   "w": 1400,
+   "d": 1100,
+   "entrance": "West",
+   "chunk": "4_-1",
+   "home": "",
+   "inside": "",
+   "status": "buildable",
+   "unlock": "story",
+   "owner": "npc"
+  },
+  {
+   "id": "cinema",
+   "x": 2700,
+   "z": -200,
+   "y": 5,
+   "w": 30,
+   "d": 28,
+   "entrance": "West",
+   "chunk": "5_-1",
+   "home": "",
+   "inside": "east_flats",
+   "status": "built",
+   "unlock": "purchase",
+   "owner": "npc"
+  },
+  {
+   "id": "fast_food",
+   "x": 2100,
+   "z": -150,
+   "y": 5,
+   "w": 28,
+   "d": 24,
+   "entrance": "West",
+   "chunk": "4_-1",
+   "home": "",
+   "inside": "east_flats",
+   "status": "built",
+   "unlock": "purchase",
+   "owner": "npc"
+  },
+  {
+   "id": "home_2story",
+   "x": 2450,
+   "z": 50,
+   "y": 5,
+   "w": 18,
+   "d": 16,
+   "entrance": "West",
+   "chunk": "4_0",
+   "home": "player_married",
+   "inside": "east_flats",
+   "status": "buildable",
+   "unlock": "marriage",
+   "owner": "player"
+  },
+  {
+   "id": "home_1story",
+   "x": 2550,
+   "z": -40,
+   "y": 5,
+   "w": 16,
+   "d": 14,
+   "entrance": "West",
+   "chunk": "4_-1",
+   "home": "player_married",
+   "inside": "east_flats",
+   "status": "buildable",
+   "unlock": "marriage",
+   "owner": "player"
+  },
+  {
+   "id": "lot_01",
+   "x": 2200,
+   "z": 80,
+   "y": 5,
+   "w": 24,
+   "d": 20,
+   "entrance": "West",
+   "chunk": "4_0",
+   "home": "",
+   "inside": "east_flats",
+   "status": "future",
+   "unlock": "purchase",
+   "owner": "player"
+  },
+  {
+   "id": "lot_02",
+   "x": 2300,
+   "z": 120,
+   "y": 5,
+   "w": 24,
+   "d": 20,
+   "entrance": "West",
+   "chunk": "4_0",
+   "home": "",
+   "inside": "east_flats",
+   "status": "future",
+   "unlock": "purchase",
+   "owner": "player"
+  },
+  {
+   "id": "lot_03",
+   "x": 2600,
+   "z": 30,
+   "y": 5,
+   "w": 24,
+   "d": 20,
+   "entrance": "West",
+   "chunk": "5_0",
+   "home": "",
+   "inside": "east_flats",
+   "status": "future",
+   "unlock": "purchase",
+   "owner": "player"
+  },
+  {
+   "id": "lot_04",
+   "x": 2400,
+   "z": -180,
+   "y": 5,
+   "w": 24,
+   "d": 20,
+   "entrance": "West",
+   "chunk": "4_-1",
+   "home": "",
+   "inside": "east_flats",
+   "status": "future",
+   "unlock": "purchase",
+   "owner": "player"
+  },
+  {
+   "id": "bridge_north",
+   "x": -90,
+   "z": 30,
+   "y": 7,
+   "w": 28,
+   "d": 10,
+   "entrance": "",
+   "chunk": "-1_0",
+   "home": "",
+   "inside": ""
+  },
+  {
+   "id": "bridge_south",
+   "x": -85,
+   "z": -140,
+   "y": 6,
+   "w": 28,
+   "d": 10,
+   "entrance": "",
+   "chunk": "-1_-1",
+   "home": "",
+   "inside": ""
+  },
+  {
+   "id": "bridge_farm",
+   "x": -125,
+   "z": 450,
+   "y": 11,
+   "w": 28,
+   "d": 10,
+   "entrance": "",
+   "chunk": "-1_0",
+   "home": "",
+   "inside": ""
+  }
+ ],
+ "paths": [
+  {
+   "from": "farm",
+   "to": "plaza",
+   "length": 632,
+   "surface": "dirt"
+  },
+  {
+   "from": "farm",
+   "to": "bus_station",
+   "length": 324,
+   "surface": "dirt"
+  },
+  {
+   "from": "bus_station",
+   "to": "carpenter",
+   "length": 78,
+   "surface": "dirt"
+  },
+  {
+   "from": "carpenter",
+   "to": "mountains",
+   "length": 432,
+   "surface": "forest"
+  },
+  {
+   "from": "plaza",
+   "to": "ranch",
+   "length": 559,
+   "surface": "dirt"
+  },
+  {
+   "from": "ranch",
+   "to": "forest",
+   "length": 1795,
+   "surface": "dirt"
+  },
+  {
+   "from": "plaza",
+   "to": "lake",
+   "length": 951,
+   "surface": "dirt"
+  },
+  {
+   "from": "lake",
+   "to": "waterfall",
+   "length": 620,
+   "surface": "forest"
+  },
+  {
+   "from": "waterfall",
+   "to": "mine",
+   "length": 58,
+   "surface": "forest"
+  },
+  {
+   "from": "forest",
+   "to": "forest_cabin",
+   "length": 2291,
+   "surface": "forest"
+  },
+  {
+   "from": "forest",
+   "to": "forest_cave",
+   "length": 447,
+   "surface": "forest"
+  },
+  {
+   "from": "plaza",
+   "to": "harbor",
+   "length": 1600,
+   "surface": "dirt"
+  },
+  {
+   "from": "harbor",
+   "to": "beach",
+   "length": 153,
+   "surface": "dirt"
+  },
+  {
+   "from": "plaza",
+   "to": "trader_camp",
+   "length": 1301,
+   "surface": "dirt"
+  },
+  {
+   "from": "trader_camp",
+   "to": "east_flats",
+   "length": 1010,
+   "surface": "dirt"
+  },
+  {
+   "from": "plaza",
+   "to": "store",
+   "length": 184,
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "library",
+   "length": 124,
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "clinic",
+   "length": 108,
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "cafe",
+   "length": 103,
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "bar",
+   "length": 84,
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "town_hall",
+   "length": 92,
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "school",
+   "length": 269,
+   "surface": "paved"
+  },
+  {
+   "from": "school",
+   "to": "iris_nook",
+   "length": 34,
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "flowers",
+   "length": 100,
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "smithy",
+   "length": 158,
+   "surface": "paved"
+  },
+  {
+   "from": "farm",
+   "to": "ranch",
+   "length": 1188,
+   "surface": "dirt"
+  },
+  {
+   "from": "art_house",
+   "to": "plaza",
+   "length": 650,
+   "surface": "dirt"
+  },
+  {
+   "from": "art_house",
+   "to": "harbor",
+   "length": 951,
+   "surface": "dirt"
+  },
+  {
+   "from": "forest_cabin",
+   "to": "waterfall",
+   "length": 182,
+   "surface": "forest"
+  },
+  {
+   "from": "lake",
+   "to": "forest_cabin",
+   "length": 617,
+   "surface": "forest"
+  },
+  {
+   "from": "bridge_farm",
+   "to": "farm",
+   "length": 358,
+   "surface": "dirt"
+  },
+  {
+   "from": "bridge_farm",
+   "to": "plaza",
+   "length": 467,
+   "surface": "dirt"
+  },
+  {
+   "from": "plaza",
+   "to": "east_flats",
+   "length": 2301,
+   "surface": "dirt"
+  },
+  {
+   "from": "east_flats",
+   "to": "cinema",
+   "length": 418,
+   "surface": "dirt"
+  },
+  {
+   "from": "east_flats",
+   "to": "fast_food",
+   "length": 212,
+   "surface": "dirt"
+  },
+  {
+   "from": "forest",
+   "to": "hidden_lake",
+   "length": 448,
+   "surface": "forest"
+  },
+  {
+   "from": "hidden_lake",
+   "to": "glowing_spring",
+   "length": 25,
+   "surface": "forest"
+  },
+  {
+   "from": "hills",
+   "to": "lake",
+   "length": 266,
+   "surface": "dirt"
+  },
+  {
+   "from": "farm_hut",
+   "to": "farm",
+   "length": 170,
+   "surface": "dirt"
+  },
+  {
+   "from": "farm_public_gate",
+   "to": "plaza",
+   "length": 447,
+   "surface": "dirt"
+  },
+  {
+   "from": "library",
+   "to": "workshop",
+   "length": 37,
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "workshop",
+   "length": 161,
+   "surface": "paved"
+  }
+ ],
+ "hidden_water": {
+  "name": "Hidden Forest Lake (closed, does NOT reach the sea)",
+  "source": "underground spring (glowing_spring)",
+  "water_plane_world_y": -1.0,
+  "places": [
+   "hidden_lake",
+   "glowing_spring"
+  ]
+ }
+}

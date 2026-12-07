@@ -1,0 +1,35 @@
+# Edmund (edmund) — mayor · male · parent · married · not romanceable
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 178,
+  "build": "stocky, dignified, round at the middle",
+  "hair": "grey, neatly combed back, with a small proud moustache",
+  "eyes": "grey-blue, shrewd, kind when he forgets himself",
+  "skin": "fair, ruddy from good dinners",
+  "outfit": "dark green waistcoat, a gold watch chain, the mayor's sash across the chest, pressed trousers",
+  "accessories": "a pocket watch, a brass village pin, a rolled scroll",
+  "palette": [
+    "#2E5E3E",
+    "#C9A227",
+    "#E9DFC7"
+  ],
+  "silhouette": "sash + round middle + moustache",
+  "face": "round, florid, a smile that comes out of nowhere",
+  "charm": "straightens his sash before every sentence",
+  "signaturePose": "hand on his chest, the other arm sweeping toward the plaza"
+}
+
+## Personality (so the face and pose fit)
+- Traits: pompous but fair underneath; loves ceremonies and speeches; wants the village to prosper; wealthy; his blind spot is his son
+- Ethics: rules are fair and explained; serve the village; never use power against a child
+- Voice: Formal and speech-like, 'dear citizens', long words; softens when met with kindness.
+- Likes: ribbons and ceremonies, a clean plaza, festival days. Dislikes: litter, being interrupted mid-speech.
+
+## Family and relations
+Bill (son), Marta (trade_partner), Dr. Hale (friend), Magnus (respects), Jonas (friend)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

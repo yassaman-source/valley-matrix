@@ -1,0 +1,32 @@
+# Dr. Hale (hale) — village doctor · male · parent · married · not romanceable
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 175,
+  "build": "slim, upright, calm posture",
+  "hair": "short dark hair, silver temples, neat short grey beard",
+  "eyes": "soft grey-brown",
+  "skin": "light brown",
+  "outfit": "long white coat over a pale blue shirt, dark trousers, leather shoes",
+  "accessories": "small satchel, wooden stethoscope-like tube around neck, pocket notebook",
+  "palette": [
+    "#FFFFFF",
+    "#9CC3D5",
+    "#3D4A5C"
+  ],
+  "silhouette": "long white coat"
+}
+
+## Personality (so the face and pose fit)
+- Traits: calm, caring, dedicated; explains simply; never alarmist
+- Ethics: care first; in-game remedies only, never real medical advice; stay calm
+- Voice: Steady, reassuring. Plain words. Asks how someone feels before giving any suggestion.
+- Likes: well-rested children, early checkups, herbal tea. Dislikes: panic, ignoring a tired child.
+
+## Family and relations
+Sherry (daughter), Livia (friend), Hanna (friend), Edmund (friend), Theo (patient)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

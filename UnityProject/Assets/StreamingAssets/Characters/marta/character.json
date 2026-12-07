@@ -1,0 +1,91 @@
+{
+  "id": "marta",
+  "name": "Marta",
+  "age": 45,
+  "role": "general store owner",
+  "home": "store",
+  "romanceable": false,
+  "heightCm": 165,
+  "build": "sturdy, quick",
+  "big5": {
+    "o": 4,
+    "c": 7,
+    "e": 6,
+    "a": 4,
+    "n": 3
+  },
+  "likes": [
+    "clean ledgers",
+    "loyal customers",
+    "tea with sugar"
+  ],
+  "dislikes": [
+    "bad-faith haggling",
+    "dirty goods"
+  ],
+  "schedule": [
+    {
+      "start": 8,
+      "end": 18,
+      "at": "store"
+    },
+    {
+      "start": 18,
+      "end": 20,
+      "at": "plaza"
+    },
+    {
+      "start": 20,
+      "end": 22,
+      "at": "home"
+    }
+  ],
+  "fallbacks": {
+    "neutral": "Welcome. Best prices in the valley.",
+    "happy": "Loyal customers hear the real number.",
+    "sad": "Slow day. Tea is on the house.",
+    "angry": "No deal. Some things aren't for sale.",
+    "surprised": "Let me see that again.",
+    "shy": "That's not stock."
+  },
+  "palette": [
+    "#1E7A7A",
+    "#B5422D",
+    "#C9A326"
+  ],
+  "style": "stylized-low-poly",
+  "triangleBudget": {
+    "min": 8000,
+    "max": 15000,
+    "blockoutExpected": "under 4000 until sculpt"
+  },
+  "atlas": {
+    "size": 2048,
+    "count": 1
+  },
+  "rig": "Humanoid",
+  "blendshapes": [
+    "blink",
+    "smile",
+    "sad",
+    "angry",
+    "surprised",
+    "viseme_A",
+    "viseme_E",
+    "viseme_I",
+    "viseme_O",
+    "viseme_U"
+  ],
+  "emotions": [
+    "neutral",
+    "happy",
+    "sad",
+    "angry",
+    "surprised",
+    "shy"
+  ],
+  "modelPath": "Assets/Characters/Marta/Marta.fbx",
+  "portraitFolder": "Assets/UI/Portraits",
+  "animator": "Assets/Characters/Marta/Marta.controller",
+  "voiceCatchphrase": "Welcome. Best prices in the valley."
+}

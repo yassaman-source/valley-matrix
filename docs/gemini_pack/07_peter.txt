@@ -1,0 +1,36 @@
+# Peter (peter) — young carpenter and tinkerer · male · youth · single · romance candidate, open to female players
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 178,
+  "build": "lean, wiry, a bit gangly, always moving",
+  "hair": "messy light-brown hair that never stays flat, with a speck of sawdust or two",
+  "eyes": "warm brown, quick, a little tired",
+  "skin": "light, a few freckles across the nose",
+  "outfit": "olive canvas work jacket over a grey henley, brown trousers with patched knees, worn boots",
+  "accessories": "tool roll on his back, goggles pushed up on his forehead, a pencil behind his ear",
+  "palette": [
+    "#6B7A3F",
+    "#B07D3E",
+    "#D8D2C4"
+  ],
+  "silhouette": "lean figure + goggles on the forehead",
+  "notes": "original design with the owner's mood in mind (young, lean, clever, kind, no powers); no costume, no mask, no red-and-blue palette",
+  "face": "boyish and friendly, an easy grin, a faint scar on the chin",
+  "charm": "talks with his hands; checks a pocket tape measure out of habit",
+  "signaturePose": "crouched next to a half-built chair, grinning up"
+}
+
+## Personality (so the face and pose fit)
+- Traits: quick-witted, jokes when nervous; brainy, kind, always a little behind on time; fixes anything; feels responsible for his family
+- Ethics: fix what is broken; share tools; never take credit unfairly
+- Voice: Fast and jokey, thinks out loud, slips into technical details and then apologizes.
+- Likes: the smell of sawdust, a puzzle to solve, his mother's tea. Dislikes: people treated unfairly, wasted wood.
+
+## Family and relations
+Livia (mother), Jasmine (sister), Gabriel (friend), Tony (friend), Ella (old_friend), Mary (friend), Theo (makes_toys_for), Leo (brother), Milo (brother)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

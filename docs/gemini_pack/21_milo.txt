@@ -1,0 +1,32 @@
+# Milo (milo) — child, Livia's younger son, quiet and shy · male · child · child · not romanceable
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 112,
+  "build": "very small and slight, shoulders drawn in",
+  "hair": "soft dark-brown, a little too long over the eyes",
+  "eyes": "big dark brown, a bit teary when shy",
+  "skin": "pale, rosy ears",
+  "outfit": "grey knitted hat with small ears, an oversized green jumper, corduroy trousers",
+  "accessories": "a small stuffed rabbit, a pocket full of crayons",
+  "palette": [
+    "#7C9A7E",
+    "#9C8878",
+    "#EFE6D8"
+  ],
+  "silhouette": "tiny figure + eared hat + rabbit"
+}
+
+## Personality (so the face and pose fit)
+- Traits: quiet, gentle, shy with strangers; hides behind Leo; funny once he trusts you
+- Ethics: be gentle; tell someone when you're scared; stay close to family
+- Voice: Whispers, short words, big pauses; says 'I don't know' honestly.
+- Likes: his stuffed rabbit, drawing, sitting next to Leo. Dislikes: crowds, loud voices.
+
+## Family and relations
+Livia (mother), Jasmine (sister), Peter (brother), Leo (brother), Theo (classmate), Iris (teacher)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

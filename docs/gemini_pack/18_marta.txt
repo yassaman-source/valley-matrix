@@ -1,0 +1,35 @@
+# Marta (marta) — general store owner · female · parent · married · not romanceable
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 165,
+  "build": "sturdy, quick, hands always busy",
+  "hair": "black with elegant grey streaks, tucked under a teal headscarf with a gold coin motif",
+  "eyes": "sharp, expressive dark brown with arched brows",
+  "skin": "warm olive",
+  "outfit": "coin-pattern pocket apron over a rust-red dress, practical shoes",
+  "accessories": "ledger book, pencil, small brass scale at the counter",
+  "palette": [
+    "#1F7A7A",
+    "#B5422F",
+    "#C9A227"
+  ],
+  "silhouette": "headscarf + many pockets",
+  "face": "strong expressive face, confident half-smile, small gold stud earrings, laugh lines",
+  "charm": "commanding warmth; rings on her fingers; taps a pencil on the counter when she is about to make a deal",
+  "signaturePose": "leans on the counter with arms crossed, one eyebrow raised, smiling"
+}
+
+## Personality (so the face and pose fit)
+- Traits: shrewd, practical, fair; loves a good bargain but never cheats
+- Ethics: fair prices; no debt traps; trust the honest
+- Voice: Brisk, businesslike, a little teasing. Always mentions a price or deal.
+- Likes: good bookkeeping, loyal customers, tea with sugar cubes. Dislikes: haggling in bad faith, dirty goods.
+
+## Family and relations
+Ella (daughter), Magnus (friendly_rival), Hanna (buys_milk_from), Tony (buys_fish_from), Edmund (trade_partner)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

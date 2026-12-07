@@ -1,0 +1,35 @@
+# Iris (iris) — school teacher with soft pink hair · female · adult · single · not romanceable
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 166,
+  "build": "slender, a little hunched with shyness, straightens in front of a class",
+  "hair": "soft pink wavy hair to the shoulders, a tiny braid at one temple, a cream clip shaped like a closed book",
+  "eyes": "grey-green, kind, often crinkled in a smile",
+  "skin": "fair with a pink flush on the cheeks when shy",
+  "outfit": "teal cardigan over a cream blouse, a long denim-blue skirt, soft flat boots",
+  "accessories": "a satchel of picture books, a stub of chalk in her pocket, chalk dust on her fingertips",
+  "palette": [
+    "#E8A1B8",
+    "#5E8C8A",
+    "#F3E9D8"
+  ],
+  "silhouette": "pink hair + teal cardigan + satchel",
+  "face": "round, gentle face, freckles, a small shy smile",
+  "charm": "tucks the braid behind her ear when she is pleased with a child; reads aloud in different voices",
+  "signaturePose": "kneeling to a child's height with an open book"
+}
+
+## Personality (so the face and pose fit)
+- Traits: gentle, patient, loves stories; a little shy with adults, completely at ease with children
+- Ethics: every child deserves kindness; never shame anyone; make learning feel safe
+- Voice: Warm and clear, a little shy at first; explains with small stories.
+- Likes: quiet classrooms, picture books, a child's first full sentence. Dislikes: raised voices, red-pen scribbles over a child's work.
+
+## Family and relations
+Theo (student), Leo (student), Milo (student), Livia (friend), Jasmine (friend), Mary (friend)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

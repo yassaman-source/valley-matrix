@@ -1,0 +1,27 @@
+name: core-tests
+# Compiles the pure-C# core + EditMode tests WITHOUT Unity (net8, LangVersion 9) and validates the persona JSON.
+# This is the first real compile check the project has ever had.
+on:
+  push:
+    branches: [main]
+    paths: ["UnityProject/**", "ai_schemas/**", "tools/**", ".github/workflows/core-tests.yml"]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Validate personas
+        run: python3 tools/validate_personas.py
+      - name: Map runtime JSON is up to date
+        run: python3 tools/export_map_runtime.py --check
+      - name: Build + test core
+        working-directory: UnityProject/CoreTests
+        run: |
+          dotnet test 2>&1 | tee test.log
+          grep -E "Passed!|Failed!" test.log | sed 's/^/::notice title=result::/'
+          grep -q "Passed!" test.log

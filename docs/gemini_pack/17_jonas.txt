@@ -1,0 +1,35 @@
+# Jonas (jonas) — old fisherman · male · parent · married · not romanceable
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 175,
+  "build": "wiry, bent a little, big hands",
+  "hair": "white, wind-tousled, with a thick white beard",
+  "eyes": "pale blue, deep crow's feet",
+  "skin": "deeply weathered brown",
+  "outfit": "navy wool sweater, a patched oilskin coat, rubber boots, a flat cap",
+  "accessories": "an unlit pipe, a coil of rope, an old brass spyglass",
+  "palette": [
+    "#1F3A5F",
+    "#C9A867",
+    "#E4E0D6"
+  ],
+  "silhouette": "flat cap + white beard + pipe",
+  "face": "kind and craggy, a gap-toothed grin",
+  "charm": "taps his pipe against his palm as if about to start a story",
+  "signaturePose": "sitting on an upturned crate, mending a net, looking up"
+}
+
+## Personality (so the face and pose fit)
+- Traits: weathered, a storyteller, patient; teases gently; proud of his son's boat; reads the weather in his knees
+- Ethics: respect the sea; teach patience; share the catch
+- Voice: Slow and seasoned, short sea stories with a lesson, calls people 'lad' and 'lass'.
+- Likes: calm tides, pipe smoke at dusk, a good story. Dislikes: litter on the beach, impatience.
+
+## Family and relations
+Tony (son), Edmund (friend), Marta (sells_fish_to), Dr. Hale (patient)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

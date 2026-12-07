@@ -1,0 +1,35 @@
+# Livia (livia) — librarian · female · parent · married · not romanceable
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 166,
+  "build": "slim, a little stooped from reading",
+  "hair": "dark chestnut with grey at the temples, a loose bun held by a pencil, glasses pushed up on top",
+  "eyes": "soft brown, gentle",
+  "skin": "light, a few fine lines",
+  "outfit": "mustard cardigan over a long grey dress, soft flat shoes",
+  "accessories": "a pencil in her bun, glasses on a chain, a ring of keys",
+  "palette": [
+    "#C9A227",
+    "#8A8F98",
+    "#5D4037"
+  ],
+  "silhouette": "bun + cardigan + keys",
+  "face": "thoughtful, a soft smile, ink on her thumb",
+  "charm": "forgets her glasses are on her head; hums quietly while shelving",
+  "signaturePose": "one finger raised, 'ah, I remember'"
+}
+
+## Personality (so the face and pose fit)
+- Traits: calm, scholarly, warm; absent-minded about everyday things; proud of her children; keeps the village's memory
+- Ethics: share knowledge gently; every child can learn; keep stories kind
+- Voice: Soft and measured, quotes books, asks gentle questions.
+- Likes: old maps, rainy afternoons, her children's laughter. Dislikes: torn pages, loud interruptions.
+
+## Family and relations
+Jasmine (daughter), Peter (son), Sara (friend), Dr. Hale (friend), Mary (lends_books_to), Leo (son), Milo (son), Iris (friend)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

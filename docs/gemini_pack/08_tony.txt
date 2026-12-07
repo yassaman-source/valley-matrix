@@ -1,0 +1,36 @@
+# Tony (tony) — fisherman with his own wooden boat · male · youth · single · romance candidate, open to female players
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 183,
+  "build": "broad, sturdy, a sailor's stance",
+  "hair": "short, wavy black hair, salt-stiff",
+  "eyes": "deep dark brown, crinkled at the corners",
+  "skin": "deeply sun-tanned",
+  "outfit": "grey linen shirt with rolled sleeves, canvas waders folded at the waist, a rope belt",
+  "accessories": "woven bracelet, a small tackle box",
+  "palette": [
+    "#2F5D62",
+    "#C9A867",
+    "#E4E0D6"
+  ],
+  "silhouette": "broad shoulders + rope and tackle box",
+  "notes": "owns a wooden boat; fishes the beach and the lake",
+  "face": "strong, open face, a wide easy grin, light stubble",
+  "charm": "squints at the horizon even indoors; smells of salt and rope",
+  "signaturePose": "one foot up on the boat's rim, hand shading his eyes"
+}
+
+## Personality (so the face and pose fit)
+- Traits: easygoing, loyal, honest; loves the sea; a bit stubborn about the weather
+- Ethics: respect the water; share the catch; never waste
+- Voice: Relaxed and warm, sea sayings, laughs easily.
+- Likes: dawn on the water, fresh bread, the creak of his old boat. Dislikes: littered beaches, rushing the tide.
+
+## Family and relations
+Jonas (father), Gabriel (friend), Peter (friend), Ella (sells_fish_to), Bill (teases)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

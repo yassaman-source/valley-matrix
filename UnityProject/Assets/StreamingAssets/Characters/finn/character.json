@@ -1,0 +1,96 @@
+{
+  "id": "finn",
+  "name": "Finn",
+  "age": 22,
+  "role": "fisherman",
+  "home": "harbor",
+  "romanceable": true,
+  "heightCm": 178,
+  "build": "lean, athletic, restless",
+  "big5": {
+    "o": 6,
+    "c": 3,
+    "e": 7,
+    "a": 5,
+    "n": 3
+  },
+  "likes": [
+    "the sea",
+    "bets about nothing",
+    "new people"
+  ],
+  "dislikes": [
+    "boredom",
+    "cruel jokes"
+  ],
+  "schedule": [
+    {
+      "start": 5,
+      "end": 12,
+      "at": "harbor"
+    },
+    {
+      "start": 12,
+      "end": 14,
+      "at": "plaza"
+    },
+    {
+      "start": 14,
+      "end": 19,
+      "at": "harbor"
+    },
+    {
+      "start": 19,
+      "end": 23,
+      "at": "plaza"
+    }
+  ],
+  "fallbacks": {
+    "neutral": "Hey. Perfect timing. The fish are biting.",
+    "happy": "This big! Okay, maybe this big.",
+    "sad": "Why the long face? We can fish and not talk.",
+    "angry": "Nah. That's not funny, that's mean.",
+    "surprised": "No way. Race you to the dock!",
+    "shy": "Shells. Not a big deal."
+  },
+  "palette": [
+    "#1E3A5E",
+    "#F4F4EF",
+    "#D8A33F"
+  ],
+  "style": "stylized-low-poly",
+  "triangleBudget": {
+    "min": 8000,
+    "max": 15000,
+    "blockoutExpected": "under 4000 until sculpt"
+  },
+  "atlas": {
+    "size": 2048,
+    "count": 1
+  },
+  "rig": "Humanoid",
+  "blendshapes": [
+    "blink",
+    "smile",
+    "sad",
+    "angry",
+    "surprised",
+    "viseme_A",
+    "viseme_E",
+    "viseme_I",
+    "viseme_O",
+    "viseme_U"
+  ],
+  "emotions": [
+    "neutral",
+    "happy",
+    "sad",
+    "angry",
+    "surprised",
+    "shy"
+  ],
+  "modelPath": "Assets/Characters/Finn/Finn.fbx",
+  "portraitFolder": "Assets/UI/Portraits",
+  "animator": "Assets/Characters/Finn/Finn.controller",
+  "voiceCatchphrase": "Hey. Perfect timing. The fish are biting."
+}

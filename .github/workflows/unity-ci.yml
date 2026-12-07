@@ -1,0 +1,57 @@
+name: unity-ci
+# 1) map-check: pure Python, always runs, needs no Unity and no license.
+# 2) unity-editmode: real Unity 6 in Docker (game-ci). Runs ONLY when the three license secrets exist
+#    (see docs/UNITY_CI.md). Without them it is reported as NOT RUN, never as passed.
+on:
+  push:
+    paths: ["UnityProject/**", "ai_schemas/**", "tools/check_map.py", ".github/workflows/unity-ci.yml"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+  checks: write
+jobs:
+  map-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Map layout vs persona cards
+        run: python3 -I tools/check_map.py UnityProject/Assets/Map/map_v3_4.json
+
+  unity-editmode:
+    needs: map-check
+    runs-on: ubuntu-latest
+    env:
+      UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+      UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+      UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+    steps:
+      - name: Report when Unity cannot run
+        if: env.UNITY_LICENSE == ''
+        run: |
+          echo "::warning title=Unity NOT RUN::Secrets UNITY_LICENSE / UNITY_EMAIL / UNITY_PASSWORD are not set. UnityLayer/ and Map/ were NOT compiled by Unity. See docs/UNITY_CI.md."
+          echo "### Unity EditMode: NOT RUN (no license secrets). Nothing here was compiled by Unity." >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/checkout@v4
+        if: env.UNITY_LICENSE != ''
+      - uses: actions/cache@v4
+        if: env.UNITY_LICENSE != ''
+        with:
+          path: UnityProject/Library
+          key: Library-${{ hashFiles('UnityProject/Packages/manifest.json', 'UnityProject/ProjectSettings/ProjectVersion.txt') }}
+          restore-keys: Library-
+      - uses: game-ci/unity-test-runner@v4
+        if: env.UNITY_LICENSE != ''
+        id: tests
+        with:
+          projectPath: UnityProject
+          unityVersion: 6000.3.27f1
+          testMode: EditMode
+          githubToken: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        if: always() && env.UNITY_LICENSE != ''
+        with:
+          name: unity-editmode-results
+          path: |
+            ${{ steps.tests.outputs.artifactsPath }}
+            UnityProject/Assets/Scenes/Blockout.unity
+          if-no-files-found: warn

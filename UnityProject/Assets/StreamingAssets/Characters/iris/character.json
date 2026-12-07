@@ -1,0 +1,91 @@
+{
+  "id": "iris",
+  "name": "Iris",
+  "age": 26,
+  "role": "librarian",
+  "home": "library",
+  "romanceable": true,
+  "heightCm": 165,
+  "build": "slim, slightly hunched when shy",
+  "big5": {
+    "o": 7,
+    "c": 5,
+    "e": 2,
+    "a": 6,
+    "n": 5
+  },
+  "likes": [
+    "rainy afternoons",
+    "picture books",
+    "being asked what she is reading"
+  ],
+  "dislikes": [
+    "loud rooms",
+    "torn pages"
+  ],
+  "schedule": [
+    {
+      "start": 8,
+      "end": 17,
+      "at": "library"
+    },
+    {
+      "start": 17,
+      "end": 19,
+      "at": "plaza"
+    },
+    {
+      "start": 19,
+      "end": 22,
+      "at": "home"
+    }
+  ],
+  "fallbacks": {
+    "neutral": "Um... hello. The library is open if you need it.",
+    "happy": "Oh. I found a page you might like.",
+    "sad": "It's fine. I can still read to you.",
+    "angry": "Don't joke about torn pages.",
+    "surprised": "Oh. I didn't expect you.",
+    "shy": "Um... if you want."
+  },
+  "palette": [
+    "#7A5EA5",
+    "#D8A33F",
+    "#BABCC4"
+  ],
+  "style": "stylized-low-poly",
+  "triangleBudget": {
+    "min": 8000,
+    "max": 15000,
+    "blockoutExpected": "under 4000 until sculpt"
+  },
+  "atlas": {
+    "size": 2048,
+    "count": 1
+  },
+  "rig": "Humanoid",
+  "blendshapes": [
+    "blink",
+    "smile",
+    "sad",
+    "angry",
+    "surprised",
+    "viseme_A",
+    "viseme_E",
+    "viseme_I",
+    "viseme_O",
+    "viseme_U"
+  ],
+  "emotions": [
+    "neutral",
+    "happy",
+    "sad",
+    "angry",
+    "surprised",
+    "shy"
+  ],
+  "modelPath": "Assets/Characters/Iris/Iris.fbx",
+  "portraitFolder": "Assets/UI/Portraits",
+  "animator": "Assets/Characters/Iris/Iris.controller",
+  "voiceCatchphrase": "Um... hello. The library is open if you need it."
+}

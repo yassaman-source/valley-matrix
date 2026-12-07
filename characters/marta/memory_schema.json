@@ -1,0 +1,67 @@
+{
+  "characterId": "marta",
+  "version": 1,
+  "aboutUser": {
+    "name": null,
+    "preferredLanguage": "en",
+    "mood": "unknown",
+    "affection": 8,
+    "pastTopics": [],
+    "giftsNoted": [],
+    "promises": [],
+    "lastSeenDay": null,
+    "timesSpoken": 0
+  },
+  "rules": {
+    "affectionRange": [
+      0,
+      100
+    ],
+    "topicMemoryCap": 24,
+    "romanceable": false,
+    "romanceTalkAllowedAtAffection": null,
+    "deltas": {
+      "kindGreeting": 1,
+      "rememberedName": 2,
+      "sharedLike": 3,
+      "helpfulAct": 3,
+      "giftLiked": 4,
+      "giftDisliked": -4,
+      "insultOrCruelJoke": -8,
+      "pressedPrivateTopic": -3,
+      "ignoredForManyDays": -2,
+      "apologyAccepted": 2
+    },
+    "gates": [
+      {
+        "min": 0,
+        "label": "polite stranger"
+      },
+      {
+        "min": 25,
+        "label": "familiar"
+      },
+      {
+        "min": 50,
+        "label": "friend"
+      },
+      {
+        "min": 75,
+        "label": "confidant"
+      },
+      {
+        "min": 90,
+        "label": "close"
+      }
+    ],
+    "howItChanges": [
+      "The game, not the model, applies at most one delta from the closed list.",
+      "Unknown delta names are rejected. Affection clamps to 0-100.",
+      "pastTopics stores topic, day, and emotion, and drops the oldest past 24.",
+      "A stated name is stored once.",
+      "mood is the user's last mood, not the character emotion tag.",
+      "Child speakers never store romantic topics.",
+      "Private facts are not stored before affection 75 unless the user offered them."
+    ]
+  }
+}

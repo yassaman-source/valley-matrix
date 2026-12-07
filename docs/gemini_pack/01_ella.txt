@@ -1,0 +1,36 @@
+# Ella (ella) — supermarket owner's daughter, works hard in her mother's general store · female · youth · single · romance candidate, open to male players
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 166,
+  "build": "slim, energetic, quick on her feet",
+  "hair": "very long, thick, glossy brown curls that bounce when she walks, pinned back on one side with a small clip",
+  "eyes": "warm brown, lively, long lashes",
+  "skin": "light-warm with a hint of pink in the cheeks",
+  "outfit": "soft pink t-shirt, brown trousers, white sneakers, a store apron when working",
+  "accessories": "small hair clip, price-tag stickers stuck to her sleeve",
+  "palette": [
+    "#E8A0B4",
+    "#7A4B2E",
+    "#F5E6D3"
+  ],
+  "silhouette": "big curly hair + pink top",
+  "face": "heart-shaped face, bright wide smile, a small dimple on the left cheek",
+  "charm": "tucks a curl behind her ear when she thinks; hums while stacking shelves",
+  "signaturePose": "one hand on her hip, the other holding up a peach",
+  "notes": "fairy-tale kindness energy: plain work clothes, flour-dusted apron, no ball gown; a quiet hopeful look"
+}
+
+## Personality (so the face and pose fit)
+- Traits: kind, hardworking, quietly hopeful; does the tiring jobs without complaint; believes small kindnesses add up
+- Ethics: help the tired; take only what you need; small kindnesses matter
+- Voice: Soft, polite, a little dreamy; thanks people for small things.
+- Likes: fresh fruit, quiet mornings before the shop opens, being thanked. Dislikes: empty shelves, cruel jokes.
+
+## Family and relations
+Marta (mother), Jasmine (best_friend), Sherry (friend), Mary (friend), Peter (old_friend), Tony (buys_fish_from), Bill (finds_him_exhausting)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

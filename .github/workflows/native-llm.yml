@@ -1,0 +1,24 @@
+name: native-llm
+on:
+  push:
+    paths: ['UnityProject/Native/**', 'UnityProject/NativeContract/**', '.github/workflows/native-llm.yml']
+  pull_request:
+    paths: ['UnityProject/Native/**', 'UnityProject/NativeContract/**', '.github/workflows/native-llm.yml']
+jobs:
+  linux-cpu:
+    runs-on: ubuntu-latest
+    env:
+      LLAMA_TAG: b12466
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get llama.cpp (pinned)
+        run: git clone --depth 1 --branch $LLAMA_TAG https://github.com/ggml-org/llama.cpp "$RUNNER_TEMP/llama.cpp"
+      - name: Tiny random test model (no downloads, no weights in git)
+        run: |
+          pip install numpy
+          python3 UnityProject/Native/ValleyLLM/tests/make_tiny_gguf.py "$RUNNER_TEMP/llama.cpp" "$RUNNER_TEMP/tiny.gguf"
+      - name: Build plugin and test
+        run: |
+          cmake -S UnityProject/Native/ValleyLLM -B "$RUNNER_TEMP/b" -DLLAMA_CPP_DIR="$RUNNER_TEMP/llama.cpp" -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_OPENMP=OFF
+          cmake --build "$RUNNER_TEMP/b" --target valley_llm_test -j4
+          "$RUNNER_TEMP/b/valley_llm_test" "$RUNNER_TEMP/tiny.gguf"

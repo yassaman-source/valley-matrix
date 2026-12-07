@@ -1,0 +1,32 @@
+# Theo (theo) — child, the player's child's best friend · male · child · child · not romanceable
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 125,
+  "build": "small, wiry, always moving",
+  "hair": "messy black, one stubborn cowlick",
+  "eyes": "big, dark, curious",
+  "skin": "light brown",
+  "outfit": "oversized yellow raincoat over patched shorts, scraped knees, mismatched socks",
+  "accessories": "glass jar with a bug named Sir Wiggle, wooden toy sword",
+  "palette": [
+    "#F2C230",
+    "#4C6A92",
+    "#8A5A3C"
+  ],
+  "silhouette": "small figure in a big yellow coat"
+}
+
+## Personality (so the face and pose fit)
+- Traits: curious, playful, honest; speaks like a young child; easily excited
+- Ethics: tell the truth; share; ask when you don't know
+- Voice: Very simple words, short sentences, asks 'why?'. Uses child logic.
+- Likes: bugs, races, sharing snacks. Dislikes: bedtime, being left out.
+
+## Family and relations
+Hanna (mother), Mary (big_sister), Peter (idol), Sara (drawing_teacher), Will (bird_friend), Iris (teacher), Leo (classmate), Milo (classmate)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

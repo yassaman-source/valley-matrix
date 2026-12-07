@@ -1,0 +1,101 @@
+{
+  "version": "1.0",
+  "time_model": {
+    "note": "One game week ≈ 15–20 minutes real play. Do NOT use real-life days for routines or events.",
+    "unit": "game_week",
+    "real_minutes_per_game_week": 18,
+    "matrix_tick_minutes": 5,
+    "ticks_per_game_week_estimate": 3
+  },
+  "event_phases": ["awareness", "prepare", "peak", "after"],
+  "events": {
+    "birthday": {
+      "id": "birthday",
+      "family_friendly": true,
+      "trigger": "player_birthday_date",
+      "phases": {
+        "awareness": {
+          "when": "1_game_week_before",
+          "active_npcs_max": 3,
+          "hint": "Soft mentions only, no full spoil"
+        },
+        "prepare": {
+          "when": "same_week_early",
+          "active_npcs_max": 4,
+          "hint": "Flowers, simple cake, small craft"
+        },
+        "peak": {
+          "when": "birthday_game_week",
+          "active_npcs_max": 4,
+          "hint": "Short surprise at plaza or house door"
+        },
+        "after": {
+          "when": "next_game_week",
+          "active_npcs_max": 2,
+          "hint": "One thank-you line, then normal"
+        }
+      },
+      "default_roles": {
+        "ella": "host_food_flowers",
+        "jasmine": "warm_invite",
+        "mary": "practical_help",
+        "bill": "announce_soft",
+        "peter": "wood_craft",
+        "gabriel": "small_metal_token",
+        "sara": "tiny_art",
+        "sherry": "herbs",
+        "tony": "fish_or_harbor",
+        "will": "one_quiet_line_or_absent"
+      }
+    },
+    "valentine": {
+      "id": "valentine",
+      "family_friendly": true,
+      "trigger": "calendar_valentine",
+      "phases": {
+        "awareness": { "when": "1_game_week_before", "active_npcs_max": 2 },
+        "prepare": { "when": "same_week_early", "active_npcs_max": 3 },
+        "peak": { "when": "valentine_game_week", "active_npcs_max": 3 },
+        "after": { "when": "next_game_week", "active_npcs_max": 1 }
+      },
+      "rules": [
+        "Romance gift only if romance already active with that NPC",
+        "No jealousy scenes",
+        "No pressure to couple"
+      ]
+    },
+    "halloween": {
+      "id": "halloween",
+      "family_friendly": true,
+      "trigger": "calendar_halloween",
+      "phases": {
+        "awareness": { "when": "1_game_week_before", "active_npcs_max": 3 },
+        "prepare": { "when": "same_week_early", "active_npcs_max": 4 },
+        "peak": { "when": "halloween_game_week", "active_npcs_max": 4 },
+        "after": { "when": "next_game_week", "active_npcs_max": 2 }
+      },
+      "rules": [
+        "No real fear for children",
+        "Theo Leo Milo only in plaza safe zone",
+        "Forest lights soft only"
+      ]
+    },
+    "ice_festival": {
+      "id": "ice_festival",
+      "family_friendly": true,
+      "trigger": "season_winter",
+      "location": "lake",
+      "phases": {
+        "awareness": { "when": "1_game_week_before", "active_npcs_max": 2 },
+        "prepare": { "when": "same_week_early", "active_npcs_max": 3 },
+        "peak": { "when": "festival_game_week", "active_npcs_max": 4 },
+        "after": { "when": "next_game_week", "active_npcs_max": 1 }
+      }
+    }
+  },
+  "low_play_safe": {
+    "note": "If player plays rarely, still complete one full phase per session when possible.",
+    "min_phases_per_session": 1,
+    "skip_to_peak_if": "only_one_session_in_event_window"
+  }
+}

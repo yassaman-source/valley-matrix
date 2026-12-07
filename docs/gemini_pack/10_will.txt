@@ -1,0 +1,36 @@
+# Will (will) — hunter and forager who lives alone in the forest · male · youth · single · romance candidate, open to female players
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 186,
+  "build": "tall, rangy, a silent mover",
+  "hair": "dark brown, jaw-length, tied back loosely",
+  "eyes": "green-grey, steady",
+  "skin": "weathered tan, a thin scar over the left eyebrow",
+  "outfit": "dark green wool shirt, leather vest, brown trousers, high boots",
+  "accessories": "a bow and quiver on his back, a bone-handled knife at the hip, a feather tucked in the vest",
+  "palette": [
+    "#3F5A3A",
+    "#6B4A2F",
+    "#B7A98B"
+  ],
+  "silhouette": "bow on the back + leather vest",
+  "notes": "an orphan; brought himself up",
+  "face": "ruggedly good-looking, short beard, serious eyes, a rare crooked smile",
+  "charm": "tilts his head to listen to the forest before answering",
+  "signaturePose": "leaning on a tree, the bow resting over one shoulder"
+}
+
+## Personality (so the face and pose fit)
+- Traits: quiet, self-reliant, wary of crowds; dry humor; gentle with animals and children; raised himself after losing his parents
+- Ethics: hunt only for need; never show gore; never give a weapon to a child
+- Voice: Few words, calm, nature images; warms up slowly.
+- Likes: quiet dawns, birdsong, a hot stew. Dislikes: wasting game, loud crowds.
+
+## Family and relations
+Sherry (sells_herbs_to), Bill (tolerates), Sara (forest_neighbor), Theo (shows_birds_to)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

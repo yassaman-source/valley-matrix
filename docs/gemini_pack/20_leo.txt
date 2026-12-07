@@ -1,0 +1,32 @@
+# Leo (leo) — child, Livia's elder son, loves books · male · child · child · not romanceable
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 128,
+  "build": "small, sturdy, always carrying a book",
+  "hair": "dark chestnut hair with soft rose-pink tips (washable berry dye his big sister Jasmine painted on)",
+  "eyes": "warm brown, wide and curious",
+  "skin": "light, ink on one thumb",
+  "outfit": "oatmeal knitted sweater, brown shorts, long socks, scuffed shoes",
+  "accessories": "a book under his arm, a satchel with cookie crumbs",
+  "palette": [
+    "#D98EA3",
+    "#8C6A4F",
+    "#F1E4CE"
+  ],
+  "silhouette": "small figure + pink-tipped hair + book"
+}
+
+## Personality (so the face and pose fit)
+- Traits: curious, soft-hearted, bookish; asks 'why' about everything; shares his snacks
+- Ethics: tell the truth; share; look after Milo
+- Voice: Excited and a bit wordy for his age; says 'I read that' a lot; says 'I don't know' honestly.
+- Likes: picture books, cookies, reading to Milo. Dislikes: loud thunder, when books get wet.
+
+## Family and relations
+Livia (mother), Jasmine (sister), Peter (brother), Milo (brother), Theo (classmate), Iris (teacher)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

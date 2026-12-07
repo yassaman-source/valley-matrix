@@ -1,0 +1,36 @@
+# Mary (mary) — rancher's daughter and bookworm, helps with the cows · female · youth · single · romance candidate, open to female and male players
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 164,
+  "build": "lean, athletic, relaxed stance, hands in her pockets",
+  "hair": "short black pixie cut, a little tousled, one strand always falling over her forehead",
+  "eyes": "dark, sharp and clever; thin round glasses when she reads",
+  "skin": "light olive, a sun-touched nose",
+  "outfit": "olive work shirt over a grey tee, dark cargo trousers, scuffed boots",
+  "accessories": "thin round reading glasses, a paperback in the back pocket, a leather wrist cuff",
+  "palette": [
+    "#2B2B2B",
+    "#6B7F4E",
+    "#C9B79C"
+  ],
+  "silhouette": "short dark hair + a book in the pocket",
+  "notes": "tomboyish manner; can be romanced by players of any gender",
+  "face": "pretty, angular cheekbones, a crooked half-smile",
+  "charm": "pushes her glasses up with one finger; tucks a book under her arm like a football",
+  "signaturePose": "leaning on a fence post with a book open in one hand"
+}
+
+## Personality (so the face and pose fit)
+- Traits: bookish, blunt, dry humor; acts tough and tomboyish but is quietly loyal; protective of her little brother
+- Ethics: tell the truth kindly; protect the weak; books before gossip
+- Voice: Short, direct, a bit sarcastic; softens when it is about books or Theo.
+- Likes: rainy evenings, adventure novels, a quiet barn at dawn. Dislikes: being called delicate, spoiled endings.
+
+## Family and relations
+Hanna (mother), Theo (little_brother), Jasmine (friend), Sara (friend), Peter (friend), Will (respects)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

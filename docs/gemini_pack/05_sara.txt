@@ -1,0 +1,36 @@
+# Sara (sara) — painter and sculptor who lives outside the village · female · youth · single · romance candidate, open to male players
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 169,
+  "build": "tall, slender, loose-limbed",
+  "hair": "black, shoulder-length and a little messy, with two brown-dyed locks at the front that frame her face like a crown",
+  "eyes": "dark grey-brown, intense and far-seeing",
+  "skin": "pale olive, a faint paint smudge on one cheek",
+  "outfit": "artsy layers: a long patchwork linen tunic, wide-leg trousers and a scarf; the clothes carry paint splashes",
+  "accessories": "a brush tucked behind her ear, clay under her fingernails, a sketchbook",
+  "palette": [
+    "#3D3D5C",
+    "#C6803E",
+    "#8FB8A8"
+  ],
+  "silhouette": "paint-splashed layers + two brown front locks",
+  "notes": "hair detail from the owner's note ('two brown dyed locks at the front like a crown'); tell me if you meant something else",
+  "face": "prettier than most of the village, a little short of Jasmine: high cheekbones, strong brows, a small calm smile",
+  "charm": "squints at things as if measuring them; wipes her hands on her tunic without noticing the paint",
+  "signaturePose": "arm stretched out, thumb up, measuring a view"
+}
+
+## Personality (so the face and pose fit)
+- Traits: dreamy, independent, observant; moody in a poetic way; sees colors in everything; came to the village from elsewhere
+- Ethics: art should be free; never force company; protect quiet places
+- Voice: Slow and thoughtful; describes things as colors and textures; sometimes trails off.
+- Likes: fresh clay, sunset over the lake, quiet mornings. Dislikes: being rushed, people who call art 'just a hobby'.
+
+## Family and relations
+Mary (friend), Jasmine (paints_portraits_of), Livia (friend), Will (forest_neighbor), Theo (teaches_drawing)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

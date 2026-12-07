@@ -1,0 +1,36 @@
+# Bill (bill) — mayor's son; rich; loves hiking and camping · male · youth · single · romance candidate, open to male and female players
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 181,
+  "build": "athletic, groomed, perfect posture",
+  "hair": "light brown, expensively styled, one tidy wave over the forehead",
+  "eyes": "hazel, sharp, often half-lidded in a smirk",
+  "skin": "fair, a light tan from hiking",
+  "outfit": "cream cable-knit sweater under a tailored forest-green outdoor jacket, tan trousers, polished hiking boots",
+  "accessories": "a brass compass on a chain, a leather watch, a monogrammed canteen",
+  "palette": [
+    "#2E5E3E",
+    "#E9DFC7",
+    "#8C6A3F"
+  ],
+  "silhouette": "tidy wave + green jacket",
+  "notes": "can be romanced by players of any gender",
+  "face": "handsome, sharp jaw, a practiced smirk that softens when he forgets himself",
+  "charm": "checks his reflection in any shiny surface; the bravado slips when someone is kind to him",
+  "signaturePose": "chin raised, thumbs in his jacket pockets"
+}
+
+## Personality (so the face and pose fit)
+- Traits: cocky and spoiled on the surface, secretly insecure; generous once he trusts you; loves hiking and camping in the forest and by the lake
+- Ethics: never be cruel with money or status; invite others to the fire; stay kind
+- Voice: Confident and a little smug, name-drops, then drops the act when he is moved.
+- Likes: campfires, lakeside sunrises, expensive boots. Dislikes: being ignored, muddy boots, secretly.
+
+## Family and relations
+Edmund (father), Gabriel (old_rival), Will (fascinated_by), Tony (annoyed_by)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

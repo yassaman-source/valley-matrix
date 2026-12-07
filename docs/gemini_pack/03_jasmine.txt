@@ -1,0 +1,36 @@
+# Jasmine (jasmine) — librarian's daughter, helps at the library, loves fashion and romance novels · female · youth · single · romance candidate, open to female and male players
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 168,
+  "build": "graceful, curvy, delicate wrists",
+  "hair": "long wild curly hair in a gorgeous violet, loose and voluminous, a few strands tied with ribbon",
+  "eyes": "large, dark violet-brown with long lashes",
+  "skin": "porcelain with a rosy blush",
+  "outfit": "black corset-style bodice over a plum blouse, long layered skirt in deep purple and black, ankle boots",
+  "accessories": "velvet ribbons, a silver locket, lace gloves",
+  "palette": [
+    "#7B3FA0",
+    "#1A1A1A",
+    "#E8D5F0"
+  ],
+  "silhouette": "big violet curls + corset + long skirt",
+  "notes": "the most beautiful of the cast; can be romanced by players of any gender",
+  "face": "the most striking face in the village: soft oval, full lips, a tiny beauty mark by the mouth",
+  "charm": "twirls a curl around her finger; always smells of lavender",
+  "signaturePose": "hand on her chest, head tilted, big smile"
+}
+
+## Personality (so the face and pose fit)
+- Traits: very girly, romantic and dramatic; sweet, a little vain, generous; cries easily and laughs loudly
+- Ethics: make people feel beautiful; never mock looks; protect soft hearts
+- Voice: Sing-song and expressive, lots of 'oh!' and 'darling', compliments freely.
+- Likes: lace and ribbons, love stories, tea with honey. Dislikes: muddy boots indoors, being rushed while getting ready.
+
+## Family and relations
+Livia (mother), Peter (brother), Ella (best_friend), Sherry (friend), Mary (friend), Sara (admires), Gabriel (friend), Leo (brother), Milo (brother)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.

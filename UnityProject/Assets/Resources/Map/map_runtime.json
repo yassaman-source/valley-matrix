@@ -1,0 +1,860 @@
+{
+ "offsetY": 5.0,
+ "riverWidth": 16,
+ "river": [
+  {
+   "x": -200,
+   "z": 1550,
+   "y": 55
+  },
+  {
+   "x": -200,
+   "z": 1400,
+   "y": 38
+  },
+  {
+   "x": -200,
+   "z": 1100,
+   "y": 28
+  },
+  {
+   "x": -200,
+   "z": 950,
+   "y": 18
+  },
+  {
+   "x": -180,
+   "z": 700,
+   "y": 14
+  },
+  {
+   "x": -150,
+   "z": 500,
+   "y": 12
+  },
+  {
+   "x": -125,
+   "z": 450,
+   "y": 11
+  },
+  {
+   "x": -120,
+   "z": 300,
+   "y": 10
+  },
+  {
+   "x": -100,
+   "z": 100,
+   "y": 8
+  },
+  {
+   "x": -90,
+   "z": 0,
+   "y": 7
+  },
+  {
+   "x": -85,
+   "z": -140,
+   "y": 6
+  },
+  {
+   "x": -80,
+   "z": -300,
+   "y": 5
+  },
+  {
+   "x": -50,
+   "z": -700,
+   "y": 3
+  },
+  {
+   "x": -20,
+   "z": -1100,
+   "y": 1
+  },
+  {
+   "x": 30,
+   "z": -1600,
+   "y": 0
+  }
+ ],
+ "seaY": 0.0,
+ "places": [
+  {
+   "id": "plaza",
+   "kind": "plaza",
+   "x": 0,
+   "z": 0,
+   "y": 6,
+   "w": 80,
+   "d": 80,
+   "wy": 0,
+   "entrance": "open",
+   "home": ""
+  },
+  {
+   "id": "store",
+   "kind": "building",
+   "x": -180,
+   "z": 40,
+   "y": 6,
+   "w": 42,
+   "d": 32,
+   "wy": 0,
+   "entrance": "East",
+   "home": "ella,marta"
+  },
+  {
+   "id": "library",
+   "kind": "building",
+   "x": 120,
+   "z": 30,
+   "y": 6,
+   "w": 36,
+   "d": 30,
+   "wy": 0,
+   "entrance": "West",
+   "home": "livia,jasmine,peter,leo,milo"
+  },
+  {
+   "id": "clinic",
+   "kind": "building",
+   "x": 40,
+   "z": 100,
+   "y": 6,
+   "w": 28,
+   "d": 24,
+   "wy": 0,
+   "entrance": "South",
+   "home": "hale,sherry"
+  },
+  {
+   "id": "cafe",
+   "kind": "building",
+   "x": 50,
+   "z": -90,
+   "y": 6,
+   "w": 30,
+   "d": 26,
+   "wy": 0,
+   "entrance": "North",
+   "home": "anton"
+  },
+  {
+   "id": "bar",
+   "kind": "building",
+   "x": -35,
+   "z": -75,
+   "y": 6,
+   "w": 28,
+   "d": 24,
+   "wy": 0,
+   "entrance": "North",
+   "home": ""
+  },
+  {
+   "id": "town_hall",
+   "kind": "building",
+   "x": 70,
+   "z": 60,
+   "y": 6,
+   "w": 26,
+   "d": 22,
+   "wy": 0,
+   "entrance": "South",
+   "home": "edmund,rosa,bill"
+  },
+  {
+   "id": "smithy",
+   "kind": "building",
+   "x": 90,
+   "z": 130,
+   "y": 7,
+   "w": 24,
+   "d": 20,
+   "wy": 0,
+   "entrance": "South",
+   "home": "magnus,gabriel"
+  },
+  {
+   "id": "school",
+   "kind": "building",
+   "x": 250,
+   "z": 100,
+   "y": 6,
+   "w": 40,
+   "d": 32,
+   "wy": 0,
+   "entrance": "West",
+   "home": ""
+  },
+  {
+   "id": "iris_nook",
+   "kind": "poi",
+   "x": 280,
+   "z": 85,
+   "y": 6,
+   "w": 14,
+   "d": 12,
+   "wy": 0,
+   "entrance": "West",
+   "home": "iris"
+  },
+  {
+   "id": "flowers",
+   "kind": "poi",
+   "x": -60,
+   "z": 80,
+   "y": 6,
+   "w": 22,
+   "d": 20,
+   "wy": 0,
+   "entrance": "South",
+   "home": ""
+  },
+  {
+   "id": "farm",
+   "kind": "farm",
+   "x": 200,
+   "z": 600,
+   "y": 12,
+   "w": 420,
+   "d": 380,
+   "wy": 0,
+   "entrance": "N/E/S",
+   "home": ""
+  },
+  {
+   "id": "farm_public_gate",
+   "kind": "poi",
+   "x": 200,
+   "z": 400,
+   "y": 8.0,
+   "w": 12,
+   "d": 8,
+   "wy": 0,
+   "entrance": "South",
+   "home": ""
+  },
+  {
+   "id": "farm_viewpoint",
+   "kind": "poi",
+   "x": 280,
+   "z": 520,
+   "y": 14,
+   "w": 10,
+   "d": 8,
+   "wy": 0,
+   "entrance": "West",
+   "home": ""
+  },
+  {
+   "id": "player_house",
+   "kind": "building",
+   "x": 200,
+   "z": 600,
+   "y": 9.5,
+   "w": 14,
+   "d": 12,
+   "wy": 0,
+   "entrance": "South",
+   "home": "player"
+  },
+  {
+   "id": "farm_hut",
+   "kind": "building",
+   "x": 320,
+   "z": 480,
+   "y": 8.5,
+   "w": 16,
+   "d": 14,
+   "wy": 0,
+   "entrance": "West",
+   "home": ""
+  },
+  {
+   "id": "bus_station",
+   "kind": "building",
+   "x": 150,
+   "z": 920,
+   "y": 16,
+   "w": 28,
+   "d": 20,
+   "wy": 0,
+   "entrance": "South",
+   "home": ""
+  },
+  {
+   "id": "ranch",
+   "kind": "building",
+   "x": -250,
+   "z": -500,
+   "y": 8,
+   "w": 200,
+   "d": 150,
+   "wy": 0,
+   "entrance": "North",
+   "home": "mary,hanna,theo"
+  },
+  {
+   "id": "harbor",
+   "kind": "building",
+   "x": 30,
+   "z": -1600,
+   "y": 1,
+   "w": 50,
+   "d": 36,
+   "wy": 0,
+   "entrance": "North",
+   "home": "tony,jonas"
+  },
+  {
+   "id": "beach",
+   "kind": "zone",
+   "x": 0,
+   "z": -1750,
+   "y": 0,
+   "w": 2000,
+   "d": 260,
+   "wy": 0,
+   "entrance": "North",
+   "home": ""
+  },
+  {
+   "id": "mountains",
+   "kind": "zone",
+   "x": 0,
+   "z": 1400,
+   "y": 45,
+   "w": 3200,
+   "d": 800,
+   "wy": 0,
+   "entrance": "South",
+   "home": ""
+  },
+  {
+   "id": "waterfall",
+   "kind": "water",
+   "x": -200,
+   "z": 1550,
+   "y": 38,
+   "w": 36,
+   "d": 44,
+   "wy": 0,
+   "entrance": "South",
+   "home": ""
+  },
+  {
+   "id": "mine",
+   "kind": "poi",
+   "x": -230,
+   "z": 1600,
+   "y": 48,
+   "w": 28,
+   "d": 22,
+   "wy": 0,
+   "entrance": "South",
+   "home": ""
+  },
+  {
+   "id": "lake",
+   "kind": "water",
+   "x": -200,
+   "z": 930,
+   "y": 16,
+   "w": 130,
+   "d": 100,
+   "wy": 16,
+   "entrance": "East",
+   "home": ""
+  },
+  {
+   "id": "workshop",
+   "kind": "building",
+   "x": 155.0,
+   "z": 42.0,
+   "y": 6,
+   "w": 16.0,
+   "d": 14.0,
+   "wy": 0,
+   "entrance": "West",
+   "home": "peter"
+  },
+  {
+   "id": "carpenter",
+   "kind": "building",
+   "x": 100,
+   "z": 980,
+   "y": 18,
+   "w": 32,
+   "d": 28,
+   "wy": 0,
+   "entrance": "South",
+   "home": ""
+  },
+  {
+   "id": "forest",
+   "kind": "zone",
+   "x": -2000,
+   "z": -100,
+   "y": 10,
+   "w": 1800,
+   "d": 1400,
+   "wy": 0,
+   "entrance": "East",
+   "home": ""
+  },
+  {
+   "id": "forest_cabin",
+   "kind": "building",
+   "x": -380,
+   "z": 1520,
+   "y": 72.0,
+   "w": 18,
+   "d": 16,
+   "wy": 0,
+   "entrance": "East",
+   "home": "will"
+  },
+  {
+   "id": "forest_cave",
+   "kind": "poi",
+   "x": -1600,
+   "z": -300,
+   "y": 8.5,
+   "w": 12,
+   "d": 10,
+   "wy": 0,
+   "entrance": "East",
+   "home": ""
+  },
+  {
+   "id": "old_stone",
+   "kind": "poi",
+   "x": -1800,
+   "z": -150,
+   "y": 11,
+   "w": 4,
+   "d": 4,
+   "wy": 0,
+   "entrance": "",
+   "home": ""
+  },
+  {
+   "id": "hidden_lake",
+   "kind": "water",
+   "x": -1650,
+   "z": 180,
+   "y": 5.5,
+   "w": 90,
+   "d": 70,
+   "wy": -1.0,
+   "entrance": "South",
+   "home": ""
+  },
+  {
+   "id": "glowing_spring",
+   "kind": "water",
+   "x": -1625,
+   "z": 180,
+   "y": -3.5,
+   "w": 6,
+   "d": 6,
+   "wy": 0,
+   "entrance": "South",
+   "home": ""
+  },
+  {
+   "id": "hills",
+   "kind": "poi",
+   "x": -420,
+   "z": 780,
+   "y": 28,
+   "w": 22,
+   "d": 18,
+   "wy": 0,
+   "entrance": "East",
+   "home": ""
+  },
+  {
+   "id": "art_house",
+   "kind": "building",
+   "x": -15,
+   "z": -650,
+   "y": 5,
+   "w": 22,
+   "d": 20,
+   "wy": 0,
+   "entrance": "East",
+   "home": "sara"
+  },
+  {
+   "id": "trader_camp",
+   "kind": "building",
+   "x": 1300,
+   "z": 60,
+   "y": 7,
+   "w": 28,
+   "d": 22,
+   "wy": 0,
+   "entrance": "West",
+   "home": "idris"
+  },
+  {
+   "id": "east_flats",
+   "kind": "zone",
+   "x": 2300,
+   "z": -80,
+   "y": 5,
+   "w": 1400,
+   "d": 1100,
+   "wy": 0,
+   "entrance": "West",
+   "home": ""
+  },
+  {
+   "id": "cinema",
+   "kind": "building",
+   "x": 2700,
+   "z": -200,
+   "y": 5,
+   "w": 30,
+   "d": 28,
+   "wy": 0,
+   "entrance": "West",
+   "home": ""
+  },
+  {
+   "id": "fast_food",
+   "kind": "building",
+   "x": 2100,
+   "z": -150,
+   "y": 5,
+   "w": 28,
+   "d": 24,
+   "wy": 0,
+   "entrance": "West",
+   "home": ""
+  },
+  {
+   "id": "home_2story",
+   "kind": "building",
+   "x": 2450,
+   "z": 50,
+   "y": 5,
+   "w": 18,
+   "d": 16,
+   "wy": 0,
+   "entrance": "West",
+   "home": "player_married"
+  },
+  {
+   "id": "home_1story",
+   "kind": "building",
+   "x": 2550,
+   "z": -40,
+   "y": 5,
+   "w": 16,
+   "d": 14,
+   "wy": 0,
+   "entrance": "West",
+   "home": "player_married"
+  },
+  {
+   "id": "lot_01",
+   "kind": "building",
+   "x": 2200,
+   "z": 80,
+   "y": 5,
+   "w": 24,
+   "d": 20,
+   "wy": 0,
+   "entrance": "West",
+   "home": ""
+  },
+  {
+   "id": "lot_02",
+   "kind": "building",
+   "x": 2300,
+   "z": 120,
+   "y": 5,
+   "w": 24,
+   "d": 20,
+   "wy": 0,
+   "entrance": "West",
+   "home": ""
+  },
+  {
+   "id": "lot_03",
+   "kind": "building",
+   "x": 2600,
+   "z": 30,
+   "y": 5,
+   "w": 24,
+   "d": 20,
+   "wy": 0,
+   "entrance": "West",
+   "home": ""
+  },
+  {
+   "id": "lot_04",
+   "kind": "building",
+   "x": 2400,
+   "z": -180,
+   "y": 5,
+   "w": 24,
+   "d": 20,
+   "wy": 0,
+   "entrance": "West",
+   "home": ""
+  },
+  {
+   "id": "bridge_north",
+   "kind": "bridge",
+   "x": -90,
+   "z": 30,
+   "y": 7,
+   "w": 28,
+   "d": 10,
+   "wy": 0,
+   "entrance": "",
+   "home": ""
+  },
+  {
+   "id": "bridge_south",
+   "kind": "bridge",
+   "x": -85,
+   "z": -140,
+   "y": 6,
+   "w": 28,
+   "d": 10,
+   "wy": 0,
+   "entrance": "",
+   "home": ""
+  },
+  {
+   "id": "bridge_farm",
+   "kind": "bridge",
+   "x": -125,
+   "z": 450,
+   "y": 11,
+   "w": 28,
+   "d": 10,
+   "wy": 0,
+   "entrance": "",
+   "home": ""
+  }
+ ],
+ "paths": [
+  {
+   "from": "farm",
+   "to": "plaza",
+   "surface": "dirt"
+  },
+  {
+   "from": "farm",
+   "to": "bus_station",
+   "surface": "dirt"
+  },
+  {
+   "from": "bus_station",
+   "to": "carpenter",
+   "surface": "dirt"
+  },
+  {
+   "from": "carpenter",
+   "to": "mountains",
+   "surface": "forest"
+  },
+  {
+   "from": "plaza",
+   "to": "ranch",
+   "surface": "dirt"
+  },
+  {
+   "from": "ranch",
+   "to": "forest",
+   "surface": "dirt"
+  },
+  {
+   "from": "plaza",
+   "to": "lake",
+   "surface": "dirt"
+  },
+  {
+   "from": "lake",
+   "to": "waterfall",
+   "surface": "forest"
+  },
+  {
+   "from": "waterfall",
+   "to": "mine",
+   "surface": "forest"
+  },
+  {
+   "from": "forest",
+   "to": "forest_cabin",
+   "surface": "forest"
+  },
+  {
+   "from": "forest",
+   "to": "forest_cave",
+   "surface": "forest"
+  },
+  {
+   "from": "plaza",
+   "to": "harbor",
+   "surface": "dirt"
+  },
+  {
+   "from": "harbor",
+   "to": "beach",
+   "surface": "dirt"
+  },
+  {
+   "from": "plaza",
+   "to": "trader_camp",
+   "surface": "dirt"
+  },
+  {
+   "from": "trader_camp",
+   "to": "east_flats",
+   "surface": "dirt"
+  },
+  {
+   "from": "plaza",
+   "to": "store",
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "library",
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "clinic",
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "cafe",
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "bar",
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "town_hall",
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "school",
+   "surface": "paved"
+  },
+  {
+   "from": "school",
+   "to": "iris_nook",
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "flowers",
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "smithy",
+   "surface": "paved"
+  },
+  {
+   "from": "farm",
+   "to": "ranch",
+   "surface": "dirt"
+  },
+  {
+   "from": "art_house",
+   "to": "plaza",
+   "surface": "dirt"
+  },
+  {
+   "from": "art_house",
+   "to": "harbor",
+   "surface": "dirt"
+  },
+  {
+   "from": "forest_cabin",
+   "to": "waterfall",
+   "surface": "forest"
+  },
+  {
+   "from": "lake",
+   "to": "forest_cabin",
+   "surface": "forest"
+  },
+  {
+   "from": "bridge_farm",
+   "to": "farm",
+   "surface": "dirt"
+  },
+  {
+   "from": "bridge_farm",
+   "to": "plaza",
+   "surface": "dirt"
+  },
+  {
+   "from": "plaza",
+   "to": "east_flats",
+   "surface": "dirt"
+  },
+  {
+   "from": "east_flats",
+   "to": "cinema",
+   "surface": "dirt"
+  },
+  {
+   "from": "east_flats",
+   "to": "fast_food",
+   "surface": "dirt"
+  },
+  {
+   "from": "forest",
+   "to": "hidden_lake",
+   "surface": "forest"
+  },
+  {
+   "from": "hidden_lake",
+   "to": "glowing_spring",
+   "surface": "forest"
+  },
+  {
+   "from": "hills",
+   "to": "lake",
+   "surface": "dirt"
+  },
+  {
+   "from": "farm_hut",
+   "to": "farm",
+   "surface": "dirt"
+  },
+  {
+   "from": "farm_public_gate",
+   "to": "plaza",
+   "surface": "dirt"
+  },
+  {
+   "from": "library",
+   "to": "workshop",
+   "surface": "paved"
+  },
+  {
+   "from": "plaza",
+   "to": "workshop",
+   "surface": "paved"
+  }
+ ]
+}

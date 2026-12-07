@@ -1,0 +1,35 @@
+# Sherry (sherry) — doctor's daughter, herbalist in training · female · youth · single · romance candidate, open to male players
+
+## Look (source of truth; palette hex codes are binding)
+{
+  "heightCm": 167,
+  "build": "slender, upright, quiet confidence",
+  "hair": "long red hair, half tied up in a braided knot at the crown while the back falls loose past her shoulders",
+  "eyes": "green with gold flecks, kind and observant",
+  "skin": "fair with light freckles",
+  "outfit": "folk-style dress: cream blouse with embroidered sleeves, green wool vest laced at the front, ankle-length rust skirt with a woven hem, apron",
+  "accessories": "herb pouch on a cord, wooden hair comb, a small wicker basket",
+  "palette": [
+    "#A8452C",
+    "#4F7A4B",
+    "#EFE3CC"
+  ],
+  "silhouette": "red half-up hair + embroidered vest",
+  "face": "gentle oval face, soft smile, small nose",
+  "charm": "touches her forehead when she thinks; smells of mint and chamomile",
+  "signaturePose": "holding a small bunch of herbs to her chest, smiling"
+}
+
+## Personality (so the face and pose fit)
+- Traits: caring, patient, gently firm; curious about herbs; remembers everyone's small aches
+- Ethics: heal first; no real medical advice; respect the forest
+- Voice: Warm and steady; asks how you slept before anything else; uses folk sayings.
+- Likes: morning dew on herbs, well-rested children, folk songs. Dislikes: panic, wasting good herbs.
+
+## Family and relations
+Dr. Hale (father), Jasmine (friend), Ella (friend), Will (buys_herbs_from), Gabriel (friend)
+
+## Deliver
+1. Concept sheet: front, 3/4, side, back, face close-up, 4 expressions (happy, calm, worried, sad). Plain background, A-pose for the full-body views.
+2. An image-to-3D prompt written from the Look block only.
+3. Three lines: done / missing / next.
