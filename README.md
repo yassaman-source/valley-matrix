@@ -73,6 +73,9 @@ See `docs/AI_COMPLETION_GUIDE.md` for a step-by-step guide to finishing the game
 
 ## Original content only
 
+See `docs/CLEAN_ROOM_REFERENCE.md` for the clean-room rules and the minimal slice to build.
+
+
 All names, characters, maps, art and code are original. No data, code or assets from any existing game are included,
 and none may be added. Model weights (`*.gguf`, Core ML packages) and secrets are never committed.
 

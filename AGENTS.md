@@ -33,5 +33,7 @@ Because all agents may push through one account, git history can't tell who did 
 
 See `docs/handoff/`. Reviews between agents: `docs/review/`.
 
+Clean-room rule and minimal slice: `docs/CLEAN_ROOM_REFERENCE.md`. Ready-to-paste prompt for another AI: `docs/PROMPT_FOR_GROK.md`.
+
 ## Open work packet (2026-10-18)
 - Grok: `docs/WORK_PACKET_GROK_new_cast.md` (new 18-character cast, old ids to replace, proposed house placement on the map).
