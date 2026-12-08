@@ -2,13 +2,7 @@
 
 | asset | source | license | used? |
 |---|---|---|---|
-| Drive `Characters/Ann.webp` | third-party game sprite sheet | not owned, not CC0, all rights reserved to the rightsholder | NO |
-| Drive `Characters/Elli.webp` | same | same | NO |
-| Drive `Characters/Karen.webp` | same | same | NO |
-| Drive `Characters/Mary.webp` | same | same | NO |
-| Drive `Characters/Popuri.webp` | same | same | NO |
-| Drive `Characters/Ch_Popuri_(Harvest_Moon-_FoMT).png` | filename itself names the game | same | NO |
-| Drive `Characters/text.txt` and Notes pasteboard | wiki-style text about those same characters | not a license to reproduce characters, plots, or schedules | read, not copied |
+| Third-party game sprites, wiki text and similar material | not owned, all rights reserved | NOT in this repository and must never be added | NO |
 | `Assets/UI/Portraits/*_neutral.png` and four `*_happy.png` | original generations for this project, 2026-10-15, from the written look blocks in `ai_schemas/personas/` | original project art; confirm the image tool's terms before a store release | YES |
 | Missing expression portraits | not generated (tool limit) | n/a | prompts only, in `characters/portraits_map.json` |
 | Blender blockout FBX | not exported in this session (Blender is not installed here) | code is original | script only |
