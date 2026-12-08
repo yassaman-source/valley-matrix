@@ -1,6 +1,15 @@
 # Valley Matrix
 
-An offline-AI parenting and farming life-sim RPG prototype for Unity (URP, Metal) on iOS.
+> **Raise a child in a living valley where every villager thinks, remembers and talks - powered by an AI that runs entirely on your phone.**
+
+An offline-AI parenting and farming life-sim RPG prototype for Unity (URP, Metal) on iOS. No cloud, no accounts, no data leaves the device.
+
+## Help wanted: finish this game
+
+The rules, the 24 villagers, the map and the AI safety layer are built and tested. What is left is the fun part:
+getting it running in Unity, art, sound, balance and on-device model tuning. The repo ships with a guide written for
+people who want to finish it **with an AI coding assistant**: [`docs/AI_COMPLETION_GUIDE.md`](docs/AI_COMPLETION_GUIDE.md).
+Fork it, point your AI at the guide, and take it as far as you like (MIT license).
 
 The player raises a child in a small valley town. Every villager has a persona card, and an on-device language
 model is used only to *word* dialogue and to *propose* choices. All game rules are deterministic C#: model output
